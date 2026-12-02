@@ -13,7 +13,7 @@ body-classes: research-page
 
 <ul class="research-team-leads">
 <li><img src="assets/suheyla-erikli-selek.jpeg" alt="" width="64" height="64"><a href="https://avesis.aybu.edu.tr/serikli" target="_blank" rel="noopener noreferrer">Associate Professor Dr Süheyla ERİKLİ SELEK</a></li>
-<li><img src="assets/menekse.jpeg" alt="" width="64" height="64"><a href="https://web.hitit.edu.tr/meneksesahin" target="_blank" rel="noopener noreferrer">Prof. Dr. Menekşe ŞAHİN</a></li>
+<li><img src="assets/menekse.jpeg" alt="" width="64" height="64"><a href="https://web.hitit.edu.tr/meneksesahin" target="_blank" rel="noopener noreferrer">Professor Dr Menekşe ŞAHİN</a></li>
 </ul>
 
 ### Team Members
