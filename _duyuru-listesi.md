@@ -1,4 +1,7 @@
 ::: {.announcement-list}
+- [New!]{.new-badge} 3 December 2026  
+  **ÇAHSPAR completes Erasmus+ organisation registration.** ÇAHSPAR is now registered on the European Commission’s Erasmus+ and European Solidarity Corps platform. The association’s Organisation ID (OID) is **E10448907**. This ID identifies ÇAHSPAR in future applications and partnerships under these programmes.
+
 - [New!]{.new-badge} 29 October 2026  
   [ÇAHSPAR First General Assembly Meeting — to be held on Saturday, 14 November 2026 at 14:00 in the Meeting Room of the Association Headquarters. Address: [Kızılırmak Mahallesi 1450. Sokak Hayat Plaza No:16/22 Çankaya/Ankara]{lang=tr}, Türkiye.](cahspar-ilk-genel-kurul-toplantisi.qmd)
 
