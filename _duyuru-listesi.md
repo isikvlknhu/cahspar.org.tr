@@ -1,7 +1,4 @@
 ::: {.announcement-list}
-- [New!]{.new-badge} 3 December 2026  
-  [CAHSPAR’s December 2026 Labour Market Monitoring Bulletin is out](cahspar-bultenleri.qmd)
-
 - [New!]{.new-badge} 29 October 2026  
   [ÇAHSPAR First General Assembly Meeting — to be held on Saturday, 14 November 2026 at 14:00 in the Meeting Room of the Association Headquarters. Address: [Kızılırmak Mahallesi 1450. Sokak Hayat Plaza No:16/22 Çankaya/Ankara]{lang=tr}, Türkiye.](cahspar-ilk-genel-kurul-toplantisi.qmd)
 
