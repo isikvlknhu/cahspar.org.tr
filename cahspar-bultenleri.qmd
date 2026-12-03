@@ -2,6 +2,7 @@
 title: "Working Life and Social Policy Bulletins"
 ---
 
+```{=html}
 <section class="bulletin-feature" aria-labelledby="december-2026-bulletin">
   <div class="bulletin-feature-copy">
     <p class="bulletin-feature-kicker">Latest issue · December 2026</p>
@@ -72,6 +73,7 @@ title: "Working Life and Social Policy Bulletins"
   .bulletin-feature .bulletin-feature-cover { max-width: 155px; justify-self: start; }
 }
 </style>
+```
 
 The Working Life and Social Policy Bulletins share the association’s activities, projects, events and key public statements. They strengthen our visibility and communication with society.
 
