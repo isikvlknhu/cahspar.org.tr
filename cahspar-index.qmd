@@ -779,4 +779,18 @@ December 2026
 [ÇAHSPAR — Global Research Programme](https://cahspar.org.tr/)  
 *Monitoring the World of Work. Advancing Social Policy.*
 
+## Rights and permissions {#rights-and-permissions}
+
+**© 2026 ÇAHSPAR. All rights reserved.** The Working Life and Social Policy Research Association holds the economic rights to its original GLSPI texts, tables, charts and graphics. Except where permitted by law, reproduction, adaptation, distribution, republication or communication to the public requires prior written permission. Third-party data and materials remain subject to their respective rights and terms of use. [Contact ÇAHSPAR for permission](iletisim.qmd).
+
+::: {lang="tr"}
+### Telif hakları ve izinsiz kullanım
+
+**© 2026 Çalışma Hayatı ve Sosyal Politika Araştırmaları Derneği (ÇAHSPAR). Tüm hakları saklıdır.** Endeks kapsamında Derneğin ürettiği özgün metin, tablo, grafik ve görseller üzerindeki mali haklar Derneğe aittir. Kanuni istisnalar, 5846 sayılı Kanun’un 35. maddesinde düzenlenen iktibas serbestisi dâhil, saklıdır. Bu istisnalar dışında söz konusu içerikler Derneğin önceden yazılı izni olmadan çoğaltılamaz, işlenemez, dağıtılamaz, yeniden yayımlanamaz veya umuma iletilemez. Üçüncü taraf veri ve materyaller için ilgili hak sahiplerinin kullanım koşulları geçerlidir.
+
+[5846 sayılı Fikir ve Sanat Eserleri Kanunu](https://agri.ktb.gov.tr/Eklenti/135532%2C5846-sayili-fikir-ve-sanat-eserleri-kanunupdf.pdf?0=) uyarınca hak ihlalinin giderilmesi veya önlenmesi (m. 66 ve 69), mali hak ihlalinde kanunda öngörülen bedel (m. 68) ve koşulları varsa tazminat (m. 70) talep edilebilir. Koruma kapsamındaki bir eserin yazılı izin olmaksızın çoğaltılması veya yayımlanması gibi fiiller, m. 71/1 kapsamındaki suçun unsurları oluştuğunda **bir yıldan beş yıla kadar hapis veya adli para cezası** gerektirebilir. Soruşturma ve kovuşturma şikâyete bağlıdır (m. 75).
+
+[Yazılı izin için Dernekle iletişime geçin](iletisim.qmd).
+:::
+
 :::
