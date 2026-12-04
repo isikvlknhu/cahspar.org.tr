@@ -32,7 +32,7 @@ body.glspi-page #quarto-document-content {
   background: linear-gradient(125deg, #102b4b 12%, #194573 72%, #116563);
   color: #fff;
 }
-.glspi-hero h1 {
+.glspi-page #quarto-document-content .glspi-hero h1 {
   max-width: 19ch;
   margin: .45rem 0 .85rem;
   padding: 0;
