@@ -1,4 +1,4 @@
-"""Build the static official-observation panel and exports from a reviewed snapshot.
+"""Build exports and, when embedded, the official-observation panel.
 
 No network requests, imputation, normalisation or composite scoring are performed.
 Run with --check to detect drift without writing files.
@@ -77,13 +77,18 @@ def panel(data):
 def outputs(data):
     page = ROOT / 'cahspar-index.qmd'
     text = page.read_text()
+    result = {
+        ROOT / 'assets/index/working-life-turkiye-2025.csv': csv_text(data),
+        ROOT / 'assets/index/working-life-turkiye-2025.json': json.dumps(data, ensure_ascii=False, indent=2) + '\n',
+    }
+    if START not in text and END not in text:
+        return result
     if text.count(START) != 1 or text.count(END) != 1:
         raise ValueError('Expected exactly one generated panel region')
     before, rest = text.split(START)
     _, after = rest.split(END)
-    return {page:before+START+'\n'+panel(data)+'\n'+END+after,
-            ROOT/'assets/index/working-life-turkiye-2025.csv':csv_text(data),
-            ROOT/'assets/index/working-life-turkiye-2025.json':json.dumps(data,ensure_ascii=False,indent=2)+'\n'}
+    result[page] = before + START + '\n' + panel(data) + '\n' + END + after
+    return result
 
 def main():
     parser = argparse.ArgumentParser()
