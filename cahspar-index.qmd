@@ -1,6 +1,6 @@
 ---
-title: "ÇAHSPAR Index"
-description: "The proposed Global Labour and Social Policy Index (GLSPI), its eight dimensions, 24 candidate indicators and fixed-reference performance methodology."
+title: "CAHSPAR Index"
+description: "Global Working Life and Social Policy Holistic Index. Explore its eight dimensions, 24 candidate indicators and fixed-reference performance methodology."
 lang: en
 body-classes: glspi-page
 page-layout: full
@@ -266,9 +266,9 @@ body.glspi-page #quarto-document-content {
 }
 </style>
 <header class="glspi-hero" id="global-labour-and-social-policy-index-glspi">
-  <p class="glspi-kicker">ÇAHSPAR Index · Global Research Programme</p>
-  <h1>Global Labour and Social Policy Index</h1>
-  <p class="glspi-lead">Measuring the quality, security and inclusiveness of working life.</p>
+  <p class="glspi-kicker">ÇAHSPAR · Global Research Programme</p>
+  <h1>CAHSPAR Index</h1>
+  <p class="glspi-lead">Global Working Life and Social Policy Holistic Index</p>
   <p>An independent global research initiative by the Association for Labour and Social Policy Research (ÇAHSPAR).</p>
   <p class="glspi-status"><a href="#development-status">Development and empirical validation</a> · Official country scores and rankings are pending.</p>
   <ul class="glspi-metrics" role="list" aria-label="Index at a glance">
