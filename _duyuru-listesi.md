@@ -1,4 +1,7 @@
 ::: {.announcement-list}
+- [New!]{.new-badge} 4 December 2026  
+  [**ÇAHSPAR publishes the Global Labour and Social Policy Index (GLSPI) methodology**](cahspar-index.qmd). The framework sets out how the annual index will assess national performance on a 0–100 scale across eight dimensions and 24 candidate indicators. Empirical validation is pending. Official country scores and rankings will follow once validation is complete. © 2026 ÇAHSPAR. All rights in the association’s original materials are reserved. [Rights and permissions](cahspar-index.qmd#rights-and-permissions).
+
 - [New!]{.new-badge} 3 December 2026  
   **ÇAHSPAR completes Erasmus+ organisation registration.** ÇAHSPAR is now registered on the European Commission’s Erasmus+ and European Solidarity Corps platform. The association’s Organisation ID (OID) is **E10448907**. This ID identifies ÇAHSPAR in future applications and partnerships under these programmes.
 
