@@ -2,20 +2,349 @@
 title: "ÇAHSPAR Index"
 description: "The proposed Global Labour and Social Policy Index (GLSPI), its eight dimensions, 24 candidate indicators and fixed-reference performance methodology."
 lang: en
-body-classes: index-page
+body-classes: glspi-page
+page-layout: full
 format:
   html:
-    toc: true
-    toc-depth: 2
+    toc: false
 ---
 
-## Global Labour and Social Policy Index (GLSPI)
+```{=html}
+<style>
+body.glspi-page #title-block-header {
+  display: none;
+}
+body.glspi-page #quarto-document-content {
+  --glspi-navy: #102b4b;
+  --glspi-blue: #194573;
+  --glspi-teal: #08746e;
+  --glspi-soft: #eef5fa;
+  --glspi-line: #dbe5ee;
+  --glspi-muted: #465b70;
+  width: 100%;
+  min-width: 0;
+  max-width: 74rem;
+  margin-inline: auto;
+}
+.glspi-hero {
+  padding: clamp(1.5rem, 6vw, 4.75rem);
+  border-radius: 1rem;
+  background: linear-gradient(125deg, #102b4b 12%, #194573 72%, #116563);
+  color: #fff;
+}
+.glspi-hero h1 {
+  max-width: 19ch;
+  margin: .45rem 0 .85rem;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  font-size: clamp(2rem, 5.2vw, 4rem);
+  line-height: 1.05;
+  text-wrap: balance;
+}
+.glspi-hero p {
+  max-width: 61ch;
+  margin-bottom: .8rem;
+}
+.glspi-kicker {
+  color: #bce8e2;
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+.glspi-hero .glspi-lead {
+  font-size: clamp(1.08rem, 2vw, 1.32rem);
+}
+.glspi-hero .glspi-status {
+  margin: 1.25rem 0 1.6rem;
+  padding: .65rem .85rem;
+  border-inline-start: 3px solid #8ddbd0;
+  background: #0b294563;
+}
+.glspi-hero .glspi-status a {
+  color: inherit;
+  text-underline-offset: .16em;
+}
+.glspi-metrics,
+.glspi-dimensions,
+.glspi-steps,
+.glspi-bars {
+  display: grid;
+  gap: .75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.glspi-metrics,
+.glspi-dimensions {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.glspi-metrics li {
+  padding: .8rem;
+  border: 1px solid #ffffff60;
+  border-radius: .65rem;
+  background: #ffffff12;
+}
+.glspi-metrics strong {
+  display: block;
+  font-size: clamp(1.35rem, 3.3vw, 2.35rem);
+  line-height: 1.12;
+}
+.glspi-metrics span {
+  font-size: .89rem;
+}
+.glspi-overview {
+  margin-block: clamp(2rem, 5vw, 3.75rem);
+}
+.glspi-overview h2 {
+  margin-top: 0;
+  color: var(--glspi-navy);
+}
+.glspi-overview p {
+  max-width: 70ch;
+}
+.glspi-dimensions a {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: .5rem;
+  padding: .85rem;
+  border: 1px solid var(--glspi-line);
+  border-radius: .65rem;
+  color: var(--glspi-navy);
+  background: #fff;
+  text-decoration: none;
+}
+.glspi-dimensions a:hover,
+.glspi-dimensions a:focus-visible {
+  border-color: var(--glspi-teal);
+  background: var(--glspi-soft);
+  text-decoration: underline;
+}
+.glspi-card-number {
+  display: block;
+  color: var(--glspi-teal);
+  font-size: .8rem;
+  font-weight: 700;
+}
+.glspi-dimensions small,
+.glspi-profile small {
+  color: var(--glspi-muted);
+}
+.glspi-steps {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  counter-reset: glspi-step;
+}
+.glspi-steps li {
+  padding: .8rem;
+  border-top: 3px solid var(--glspi-teal);
+  background: var(--glspi-soft);
+  color: var(--glspi-navy);
+  font-size: .94rem;
+  font-weight: 650;
+}
+.glspi-steps li::before {
+  display: block;
+  margin-bottom: .25rem;
+  color: var(--glspi-teal);
+  font-size: .8rem;
+  counter-increment: glspi-step;
+  content: counter(glspi-step, decimal-leading-zero);
+}
+.glspi-profile {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr);
+  align-items: center;
+  gap: clamp(1.25rem, 4vw, 3rem);
+  padding: clamp(1.1rem, 4vw, 2.5rem);
+  border: 1px solid var(--glspi-line);
+  border-radius: .85rem;
+  background: var(--glspi-soft);
+}
+.glspi-profile .glspi-score {
+  margin-block: .4rem;
+  color: var(--glspi-navy);
+  font-size: clamp(2.25rem, 5vw, 4rem);
+  font-weight: 700;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.glspi-profile .glspi-score small {
+  font-size: .45em;
+}
+.glspi-bars li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: .2rem .75rem;
+  color: var(--glspi-navy);
+  font-size: .91rem;
+}
+.glspi-bar {
+  grid-column: 1 / -1;
+  height: .48rem;
+  border-radius: 1rem;
+  background: linear-gradient(90deg, var(--glspi-teal) var(--score), #cbd9e4 var(--score));
+}
+.glspi-jumps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem 1rem;
+  margin: 1.2rem 0 0;
+}
+.glspi-jumps a {
+  color: var(--glspi-blue);
+  font-weight: 650;
+  text-underline-offset: .2em;
+}
+.glspi-methodology {
+  max-width: 57rem;
+  margin: 3rem auto 0;
+  padding-top: 1.25rem;
+  border-top: 2px solid var(--glspi-blue);
+  line-height: 1.62;
+  overflow-wrap: break-word;
+}
+.glspi-methodology .glspi-method-title {
+  margin: 0 0 .6rem;
+  color: var(--glspi-navy);
+  font-size: clamp(1.65rem, 3vw, 2.45rem);
+  font-weight: 750;
+}
+.glspi-methodology section.level2 {
+  margin-top: 2.6rem;
+}
+.glspi-methodology h2,
+.glspi-methodology h3 {
+  color: var(--glspi-navy);
+}
+.glspi-methodology table {
+  width: 100%;
+  font-size: .94rem;
+  font-variant-numeric: tabular-nums;
+}
+.glspi-methodology thead th {
+  background: var(--glspi-soft);
+  color: var(--glspi-navy);
+}
+.glspi-methodology td,
+.glspi-methodology th {
+  padding: .55rem .65rem;
+  overflow-wrap: anywhere;
+  vertical-align: top;
+}
+.glspi-formula {
+  padding: .75rem 1rem;
+  border-inline-start: 3px solid var(--glspi-teal);
+  background: var(--glspi-soft);
+  color: var(--glspi-navy);
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+}
+.glspi-formula p {
+  margin: 0;
+}
+@media (max-width: 860px) {
+  .glspi-steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .glspi-metrics,
+  .glspi-dimensions,
+  .glspi-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .glspi-profile {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .glspi-methodology td,
+  .glspi-methodology th {
+    padding: .4rem .3rem;
+    font-size: .87rem;
+  }
+}
+</style>
+<header class="glspi-hero" id="global-labour-and-social-policy-index-glspi">
+  <p class="glspi-kicker">ÇAHSPAR Index · Global Research Programme</p>
+  <h1>Global Labour and Social Policy Index</h1>
+  <p class="glspi-lead">Measuring the quality, security and inclusiveness of working life.</p>
+  <p>An independent global research initiative by the Association for Labour and Social Policy Research (ÇAHSPAR).</p>
+  <p class="glspi-status"><a href="#development-status">Development and empirical validation</a> · Official country scores and rankings are pending.</p>
+  <ul class="glspi-metrics" role="list" aria-label="Index at a glance">
+    <li><strong>8</strong><span>Core dimensions</span></li>
+    <li><strong>24</strong><span>Candidate indicators</span></li>
+    <li><strong>0–100</strong><span>Performance scale</span></li>
+    <li><strong>Annual</strong><span>Assessment cycle</span></li>
+  </ul>
+</header>
+<nav class="glspi-jumps" aria-label="GLSPI page sections">
+  <a href="#glspi-dimensions">Eight dimensions</a>
+  <a href="#how-the-index-works">How it works</a>
+  <a href="#illustrative-performance-profile">Illustrative profile</a>
+  <a href="#glspi-methodology">Full methodology</a>
+</nav>
+<section class="glspi-overview" id="glspi-dimensions" aria-labelledby="glspi-dimensions-title">
+  <h2 id="glspi-dimensions-title">Eight dimensions</h2>
+  <p>Each dimension has an initial weight of 12.5%. Select a dimension to see its candidate indicators.</p>
+  <div class="glspi-dimensions">
+    <a href="#dimension-01-labour-market-performance"><span><span class="glspi-card-number" aria-hidden="true">01</span> <strong>Labour Market Performance</strong></span><small>12.5% weight</small></a>
+    <a href="#dimension-02-economic-security"><span><span class="glspi-card-number" aria-hidden="true">02</span> <strong>Economic Security</strong></span><small>12.5% weight</small></a>
+    <a href="#dimension-03-industrial-relations"><span><span class="glspi-card-number" aria-hidden="true">03</span> <strong>Industrial Relations</strong></span><small>12.5% weight</small></a>
+    <a href="#dimension-04-social-protection"><span><span class="glspi-card-number" aria-hidden="true">04</span> <strong>Social Protection</strong></span><small>12.5% weight</small></a>
+    <a href="#dimension-05-equality-and-inclusion"><span><span class="glspi-card-number" aria-hidden="true">05</span> <strong>Equality and Inclusion</strong></span><small>12.5% weight</small></a>
+    <a href="#dimension-06-decent-work-and-safety"><span><span class="glspi-card-number" aria-hidden="true">06</span> <strong>Decent Work and Safety</strong></span><small>12.5% weight</small></a>
+    <a href="#dimension-07-fundamental-labour-rights"><span><span class="glspi-card-number" aria-hidden="true">07</span> <strong>Fundamental Labour Rights</strong></span><small>12.5% weight</small></a>
+    <a href="#dimension-08-future-readiness"><span><span class="glspi-card-number" aria-hidden="true">08</span> <strong>Future Readiness</strong></span><small>12.5% weight</small></a>
+  </div>
+</section>
+<section class="glspi-overview" id="how-the-index-works" aria-labelledby="glspi-process-title">
+  <h2 id="glspi-process-title">How the index works</h2>
+  <ol class="glspi-steps" role="list">
+    <li>International data collection</li>
+    <li>Data quality and harmonisation</li>
+    <li>Fixed-reference normalisation</li>
+    <li>Eight dimension scores</li>
+    <li>Weighted aggregation</li>
+    <li>GLSPI performance score</li>
+  </ol>
+</section>
+<section class="glspi-overview" id="illustrative-performance-profile" aria-labelledby="glspi-profile-title">
+  <div class="glspi-profile">
+    <div>
+      <h2 id="glspi-profile-title">Illustrative performance profile</h2>
+      <p class="glspi-score">72.5 <small>/ 100</small></p>
+      <p>Hypothetical example using eight equally weighted dimension scores.</p>
+      <a href="#illustrative-calculation">See the worked calculation</a>
+    </div>
+    <ul class="glspi-bars" role="list" aria-label="Illustrative dimension scores out of 100">
+      <li><span>Labour Market Performance</span><strong>82</strong><span class="glspi-bar" style="--score: 82%" aria-hidden="true"></span></li>
+      <li><span>Economic Security</span><strong>74</strong><span class="glspi-bar" style="--score: 74%" aria-hidden="true"></span></li>
+      <li><span>Industrial Relations</span><strong>55</strong><span class="glspi-bar" style="--score: 55%" aria-hidden="true"></span></li>
+      <li><span>Social Protection</span><strong>86</strong><span class="glspi-bar" style="--score: 86%" aria-hidden="true"></span></li>
+      <li><span>Equality and Inclusion</span><strong>69</strong><span class="glspi-bar" style="--score: 69%" aria-hidden="true"></span></li>
+      <li><span>Decent Work and Safety</span><strong>73</strong><span class="glspi-bar" style="--score: 73%" aria-hidden="true"></span></li>
+      <li><span>Fundamental Labour Rights</span><strong>78</strong><span class="glspi-bar" style="--score: 78%" aria-hidden="true"></span></li>
+      <li><span>Future Readiness</span><strong>63</strong><span class="glspi-bar" style="--score: 63%" aria-hidden="true"></span></li>
+    </ul>
+  </div>
+</section>
+```
 
-*Measuring the quality, security and inclusiveness of working life.*
+::: {#glspi-methodology .glspi-methodology}
 
-**An independent global research initiative by the Association for Labour and Social Policy Research (ÇAHSPAR).**
-
----
+```{=html}
+<div class="glspi-method-title" role="heading" aria-level="2">Methodology and technical documentation</div>
+<nav class="glspi-jumps" aria-label="Methodology sections">
+  <a href="#objectives">Objectives</a>
+  <a href="#index-architecture">Architecture</a>
+  <a href="#indicator-framework">Indicators</a>
+  <a href="#data-sources">Data sources</a>
+  <a href="#normalisation">Scoring</a>
+  <a href="#robustness-and-scientific-validation">Validation</a>
+  <a href="#methodological-references">References</a>
+</nav>
+```
 
 ## Introducing the ÇAHSPAR Index
 
@@ -208,11 +537,15 @@ The GLSPI adopts a fixed-reference normalisation framework that transforms indiv
 
 For positively oriented indicators:
 
+::: {.glspi-formula}
 S = 100 × (x − L) / (U − L)
+:::
 
 For negatively oriented indicators:
 
+::: {.glspi-formula}
 S = 100 × (U − x) / (U − L)
+:::
 
 Where:
 
@@ -234,7 +567,9 @@ Indicator-specific boundaries will be documented in the final technical codebook
 
 The initial GLSPI framework assigns equal weights to the eight dimensions.
 
+::: {.glspi-formula}
 **Dimension weight = 100% / 8 = 12.5%**
+:::
 
 Within each dimension, indicators are initially assigned equal weights.
 
@@ -252,7 +587,9 @@ The GLSPI is calculated through a two-stage aggregation procedure.
 
 Each dimension score is calculated as the arithmetic mean of its normalised indicators.
 
+::: {.glspi-formula}
 D = (S₁ + S₂ + S₃) / 3
+:::
 
 Where D represents the dimension score and S represents the corresponding normalised indicator score.
 
@@ -260,7 +597,9 @@ Where D represents the dimension score and S represents the corresponding normal
 
 The overall GLSPI score is calculated as the weighted arithmetic mean of the eight dimension scores.
 
+::: {.glspi-formula}
 GLSPI = 0.125 × (D₁ + D₂ + D₃ + D₄ + D₅ + D₆ + D₇ + D₈)
+:::
 
 The resulting composite score ranges from 0 to 100.
 
@@ -317,7 +656,9 @@ The GLSPI is an annual performance index. It does not measure performance relati
 
 Annual changes are assessed by comparing index scores calculated under the same methodological framework.
 
+::: {.glspi-formula}
 Annual score change = GLSPI in year t − GLSPI in year t−1
+:::
 
 For example, an increase from 65.0 to 69.0 represents an improvement of 4.0 index points.
 
@@ -437,3 +778,5 @@ Official country scores and rankings will be released following the completion o
 December 2026  
 [ÇAHSPAR — Global Research Programme](https://cahspar.org.tr/)  
 *Monitoring the World of Work. Advancing Social Policy.*
+
+:::
