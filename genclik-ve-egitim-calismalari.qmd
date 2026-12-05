@@ -1,9 +1,9 @@
 ---
-title: "Youth and Education Studies Research Group"
+title: "Youth, Career and Education Studies Research Group"
 body-classes: research-page
 ---
 
-![](assets/genclik-ve-egitim-calismalari-en.png){fig-alt="Youth and Education Studies Research Group" fig-align="center" width="560" .research-group-banner}
+![](assets/genclik-ve-egitim-calismalari-en.png){fig-alt="Youth, Career and Education Studies Research Group" fig-align="center" width="560" .research-group-banner}
 
 ::: {.research-team}
 
@@ -21,7 +21,7 @@ body-classes: research-page
 
 ### About
 
-The Youth and Education Studies Research Group examines young people’s participation in education, employment and social life from an interdisciplinary perspective. Its main aim is to understand the opportunities and inequalities they face, examine how education and skills policies affect their lives and produce scientific knowledge that contributes to their social and economic empowerment.
+The Youth, Career and Education Studies Research Group examines young people’s participation in education, employment and social life from an interdisciplinary perspective. Its main aim is to understand the opportunities and inequalities they face, examine how education and skills policies affect their lives and produce scientific knowledge that contributes to their social and economic empowerment.
 
 Research focuses on interconnected areas including the transition from education to employment, youth unemployment, skills development, entrepreneurship, digital transformation and young people’s social participation. The effects of changes in education and working life on young people’s futures are central research interests.
 
