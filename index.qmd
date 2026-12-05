@@ -97,6 +97,6 @@ The Working Life and Social Policy Research Association (ÇAHSPAR) is an indepen
 
 <a class="research-card" href="goc-uyum-ve-sosyal-butunlesme.html"><img src="assets/goc-uyum-ve-sosyal-butunlesme-en.png" alt="" loading="lazy" width="1536" height="1024"><span>Migration, Integration and Social Cohesion Research Group</span><span class="card-arrow" aria-hidden="true">↗</span></a>
 
-<a class="research-card" href="genclik-ve-egitim-calismalari.html"><img src="assets/genclik-ve-egitim-calismalari-en.png" alt="" loading="lazy" width="1536" height="1024"><span>Youth and Education Studies Research Group</span><span class="card-arrow" aria-hidden="true">↗</span></a>
+<a class="research-card" href="genclik-ve-egitim-calismalari.html"><img src="assets/genclik-ve-egitim-calismalari-en.png" alt="" loading="lazy" width="1536" height="1024"><span>Youth, Career and Education Studies Research Group</span><span class="card-arrow" aria-hidden="true">↗</span></a>
 
 :::
