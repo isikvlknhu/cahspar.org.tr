@@ -10,6 +10,6 @@ title: "Research Groups"
 - [Social Entrepreneurship and Sustainability Studies](sosyal-girisimcilik-ve-surdurulebilirlik.qmd)
 - [Digital Transformation, Artificial Intelligence and the Society of the Future](dijital-donusum-yapay-zeka-ve-gelecegin-toplumu.qmd)
 - [Migration, Integration and Social Cohesion](goc-uyum-ve-sosyal-butunlesme.qmd)
-- [Youth and Education Studies](genclik-ve-egitim-calismalari.qmd)
+- [Youth, Career and Education Studies](genclik-ve-egitim-calismalari.qmd)
 
 The groups share an international research horizon and use the [association’s geographical framework](about.qmd#a-global-research-horizon) as a reference. Each study will define its country coverage, methods and sources of evidence.
