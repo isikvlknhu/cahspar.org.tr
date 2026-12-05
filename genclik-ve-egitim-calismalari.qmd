@@ -9,10 +9,9 @@ body-classes: research-page
 
 ## Research Team
 
-### Research Group Co-Leads
+### Research Group Lead
 
 <ul class="research-team-leads">
-<li><img src="assets/mehmet-zanbak.jpeg" alt="" width="64" height="64"><a href="https://avesis.akdeniz.edu.tr/mehmetzanbak" target="_blank" rel="noopener noreferrer">Professor Dr Mehmet ZANBAK</a></li>
 <li><img src="assets/serhat-ozturk-portrait.jpeg" alt="" width="64" height="64"><a href="https://avesis.hacettepe.edu.tr/sozturk" target="_blank" rel="noopener noreferrer">Associate Professor Dr Muhammet Serhat ÖZTÜRK</a></li>
 </ul>
 
