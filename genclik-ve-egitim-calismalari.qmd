@@ -21,45 +21,47 @@ body-classes: research-page
 
 ### About
 
-The Youth, Career and Education Studies Research Group examines young people’s participation in education, employment and social life from an interdisciplinary perspective. Its main aim is to understand the opportunities and inequalities they face, examine how education and skills policies affect their lives and produce scientific knowledge that contributes to their social and economic empowerment.
+The Youth, Career and Education Studies Research Group examines the interconnected relationships between youth, education, career development and working life from an interdisciplinary perspective. Its main aim is to understand the opportunities and inequalities individuals encounter in their educational and career pathways, with particular attention to young people, and to produce scientific knowledge that contributes to their social and economic empowerment.
 
-Research focuses on interconnected areas including the transition from education to employment, youth unemployment, skills development, entrepreneurship, digital transformation and young people’s social participation. The effects of changes in education and working life on young people’s futures are central research interests.
+Research focuses on youth policies, education systems, career guidance and counselling, career management, employability, skills development and the transition from education to employment. The group also examines how technological, economic and social transformations shape educational choices, career trajectories and participation in working life.
 
 ### Priority Research Areas
 
-- Youth policies
+- Youth policies and social participation
 - Education policies and educational inequality
-- The transition from education to work
-- Youth employment and unemployment
+- Career development and career management
+- Career guidance and counselling
+- Career aspirations, choices and trajectories
+- School-to-work transitions
+- Youth employment, unemployment and employability
 - Young people not in education, employment or training (NEET)
 - Young people’s labour force participation
-- Vocational education and skills development
-- Future skills and lifelong learning
+- Vocational education, internships and work-based learning
+- Skills development, future skills and lifelong learning
+- Higher education and graduate employment
 - Digital skills and digital education
 - Youth entrepreneurship and social entrepreneurship
-- Young people’s economic and social empowerment
-- Youth poverty and social exclusion
-- Education, employment and social mobility
-- Young people’s social and political participation
+- Youth empowerment, poverty and social exclusion
+- Education, career development and social mobility
 - Youth and technology
-- Artificial intelligence and the future of education
+- Artificial intelligence and the future of education and careers
 - Equal opportunities in education and working life
 - Young people’s expectations for the future and life choices
 
 ### Research Approach
 
-The group understands youth as a significant life stage in which **education, employment, economic independence, social participation and life transitions** take shape, alongside its definition as an age range.
+The group understands youth as a significant life stage in which **education, career choices, employment, economic independence, social participation and life transitions** take shape, while recognising career development as a lifelong process.
 
-It explores the relationship between education and working life, the match between young people’s skills and labour market needs, and the structural factors affecting their participation in economic and social life.
+It explores the relationship between education and working life, the match between individuals’ skills and labour market needs, the role of career guidance and institutional support, and the structural factors shaping access to educational and career opportunities.
 
-Using quantitative and qualitative methods, research examines the experiences of different groups of young people and inequalities of opportunity. It focuses particularly on **the effects of digital transformation, artificial intelligence and changes in working life on young people’s educational and career pathways**.
+Using quantitative and qualitative methods, research examines diverse educational and career experiences and inequalities of opportunity. It focuses particularly on **the effects of digital transformation, artificial intelligence and changes in working life on educational pathways, career development and employability**.
 
 ### Our Work
 
-The research group supports the production and sharing of knowledge through **research projects • youth research • education and labour market analyses • field studies • academic publications • policy analyses • workshops • conferences • training • policy reports • early-career researcher networks**.
+The research group supports the production and sharing of knowledge through **research projects • youth research • career development studies • education and labour market analyses • field studies • academic publications • policy analyses • workshops • conferences • training • policy reports • early-career researcher networks**.
 
-Through partnerships with academia, public bodies, educational institutions, the private sector, local authorities and civil society organisations, it aims to translate research findings into policies and practices for young people.
+Through partnerships with academia, public bodies, educational institutions, career centres, the private sector, local authorities and civil society organisations, it aims to translate research findings into evidence-informed policies and practices in youth, career development and education.
 
 ### Core Objective
 
-**To produce scientific knowledge that strengthens young people’s participation in education, employment and social life, and contribute to education and youth policies that are more inclusive, equitable and responsive to future needs.**
+**To produce scientific knowledge that strengthens participation in education, career development, employment and social life, particularly among young people, and to contribute to inclusive, equitable and future-oriented youth, education and career development policies and practices.**
