@@ -9,10 +9,11 @@ body-classes: research-page
 
 ## Research Team
 
-### Research Group Lead
+### Research Group Co-Leads
 
 <ul class="research-team-leads">
 <li><img src="assets/ekrem-erdogan.png" alt="" width="64" height="64"><a href="https://eerdogan.sakarya.edu.tr/" target="_blank" rel="noopener noreferrer">Professor Dr Ekrem ERDOĞAN</a></li>
+<li><img src="assets/mehmet-zanbak.jpeg" alt="" width="64" height="64"><a href="https://avesis.akdeniz.edu.tr/mehmetzanbak" target="_blank" rel="noopener noreferrer">Professor Dr Mehmet ZANBAK</a></li>
 </ul>
 
 ### Team Members
