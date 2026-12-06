@@ -57,6 +57,10 @@ The Working Life and Social Policy Research Association (ÇAHSPAR) is an indepen
 
 {{< include _duyuru-listesi.md >}}
 
+::: {.announcements-archive-link}
+[More announcements](duyurular.qmd){.button-secondary}
+:::
+
 :::
 :::
 
