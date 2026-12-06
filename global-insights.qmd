@@ -1,0 +1,20 @@
+---
+title: "Global Insights"
+description: "ÇAHSPAR’s thematic research and policy report archive."
+body-classes: publication-page
+format:
+  html:
+    css:
+      - styles-editorial-mobile-masthead.css
+      - publications.css
+---
+
+::: {.publication-intro}
+Global Insights is ÇAHSPAR’s series for in-depth research and policy analysis on working life and social policy. It draws on the [CGCI-40 Global Database](global-database.qmd) and other evidence relevant to each report.
+:::
+
+## Reports {.publication-section-title}
+
+::: {.publication-panel}
+No Global Insights reports have been published yet. Explore the [Global Monthly archive](global-monthly.qmd) for current monitoring.
+:::

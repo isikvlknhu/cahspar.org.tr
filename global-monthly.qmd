@@ -1,0 +1,46 @@
+---
+title: "Global Monthly"
+description: "Read and download ÇAHSPAR’s Global Labour and Social Policy Monitor."
+body-classes: publication-page
+format:
+  html:
+    css:
+      - styles-editorial-mobile-masthead.css
+      - publications.css
+---
+
+::: {.publication-intro}
+The Global Labour and Social Policy Monitor follows developments in work, rights, social protection and the social economy using the [CGCI-40 Global Database](global-database.qmd).
+:::
+
+## Issues {.publication-section-title}
+
+::: {#december-2026 .publication-entry}
+::: {.publication-cover}
+![](assets/publications/2026-12/monthly-cover.jpg){fig-alt="Cover of ÇAHSPAR Global Monthly, December 2026, Audited Review Edition" width=594 height=840}
+:::
+
+::: {.publication-details}
+```{=html}
+<p class="publication-meta"><time datetime="2026-12">December 2026</time> · Volume 1, Issue 1 · English · 8 pages</p>
+```
+
+### Beyond employment: the global decent work challenge {.unlisted}
+
+**Audited Review Edition**
+
+The inaugural issue examines the quality of employment alongside its prevalence. It brings together evidence on labour markets and purchasing power, collective representation, social protection, inequality and the changing world of work. The issue covers 40 indicator codes across 13 dimensions and documents the reference period and scope of the figures it reports.
+
+::: {.publication-note}
+**Data availability.** The audit reports source-supported values for 39 of 40 indicators. The global observation for labour underutilisation (LU4, CGCI-05) remains pending. The data cut-off was 4 December 2026.
+:::
+
+::: {.publication-actions}
+[Download full report (PDF)](assets/publications/2026-12/CAHSPAR_Global_Monthly_December_2026_Audited.pdf){.publication-download download="CAHSPAR_Global_Monthly_December_2026_Audited.pdf"}
+
+[Download indicator audit (CSV)](assets/publications/2026-12/CAHSPAR_CGCI40_Dec2026_Audit.csv){download="CAHSPAR_CGCI40_Dec2026_Audit.csv"}
+:::
+
+**Suggested citation.** ÇAHSPAR. (2026). *Beyond employment: The global decent work challenge*. Global Monthly, 1(1), Audited Review Edition.
+:::
+:::

@@ -1,0 +1,40 @@
+---
+title: "Research & Publications"
+description: "Explore ÇAHSPAR’s global research programme, from the CGCI-40 database to its publications and annual Index."
+body-classes: publication-page
+format:
+  html:
+    css:
+      - styles-editorial-mobile-masthead.css
+      - publications.css
+---
+
+::: {.publication-intro}
+ÇAHSPAR brings together international evidence on working life and social policy to track developments, examine policy questions and assess country performance.
+:::
+
+::: {.publication-foundation}
+## [CGCI-40 Global Database](global-database.qmd)
+
+The programme’s evidence base brings together 40 indicators across 13 dimensions. It records what each source measures, when it was measured and where the estimate applies. Global Monthly draws on this evidence for regular monitoring, and Global Insights uses it to investigate specific policy questions.
+:::
+
+::: {.publication-series}
+::: {.publication-panel}
+## [Global Monthly](global-monthly.qmd)
+
+A monthly statistical bulletin that tracks global developments in work, rights, social protection and the social economy. Each issue identifies the reference periods and coverage of its figures.
+:::
+
+::: {.publication-panel}
+## [Global Insights](global-insights.qmd)
+
+Thematic research and policy reports that examine specific working life and social policy questions in depth.
+:::
+:::
+
+::: {.publication-panel .publication-index}
+## [ÇAHSPAR Index](cahspar-index.qmd)
+
+The annual Global Working Life and Social Policy Holistic Index is designed to assess national performance across eight dimensions. The methodology and candidate indicators are available. Empirical validation is underway, and official country scores and rankings are pending.
+:::

@@ -62,8 +62,18 @@ website:
             href: goc-uyum-ve-sosyal-butunlesme.qmd
           - text: "Youth, Career and Education Studies Research Group"
             href: genclik-ve-egitim-calismalari.qmd
-      - text: "ÇAHSPAR INDEX"
-        href: cahspar-index.qmd
+      - text: "Research & Publications"
+        menu:
+          - text: "Research Overview"
+            href: research-publications.qmd
+          - text: "CGCI-40 Global Database"
+            href: global-database.qmd
+          - text: "Global Monthly"
+            href: global-monthly.qmd
+          - text: "Global Insights"
+            href: global-insights.qmd
+          - text: "ÇAHSPAR Index"
+            href: cahspar-index.qmd
       - text: "Newsroom"
         menu:
           - text: "Working Life and Social Policy Bulletins"

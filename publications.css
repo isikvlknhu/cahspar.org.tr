@@ -1,0 +1,132 @@
+body.publication-page #quarto-document-content {
+  width: 100%;
+  min-width: 0;
+  max-width: 72rem;
+  margin-inline: auto;
+}
+
+.publication-page #title-block-header .description {
+  display: none;
+}
+
+.publication-intro {
+  max-width: 48rem;
+  margin-bottom: 2rem;
+  font-size: clamp(1.08rem, 2vw, 1.28rem);
+}
+
+.publication-foundation,
+.publication-panel {
+  padding: clamp(1rem, 3vw, 1.75rem);
+  border: 1px solid #d1dfe3;
+  border-radius: .35rem;
+}
+
+.publication-foundation {
+  border-inline-start: .3rem solid #08746e;
+  background: #edf5f4;
+}
+
+.publication-panel {
+  background: #f6f8f9;
+}
+
+.publication-series {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-block: 1rem;
+}
+
+.publication-page #quarto-document-content :is(.publication-foundation, .publication-panel) h2 {
+  margin: 0 0 .5rem;
+  padding: 0;
+  border: 0;
+  font-size: 1.35rem;
+}
+
+.publication-foundation p:last-child,
+.publication-panel p:last-child,
+.publication-note p:last-child {
+  margin-bottom: 0;
+}
+
+.publication-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 14rem) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1.25rem, 4vw, 3rem);
+  padding-block: 1.75rem;
+  border-bottom: 1px solid #d1dfe3;
+}
+
+.publication-cover :is(p, figure, .quarto-figure) {
+  margin: 0;
+}
+
+.publication-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: .2rem;
+  box-shadow: 0 .2rem .7rem #123b5933;
+}
+
+.publication-page #quarto-document-content .publication-details h3 {
+  margin-top: .4rem;
+  color: #123b59;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  line-height: 1.2;
+}
+
+main.content .publication-meta {
+  margin-bottom: .35rem;
+  color: #475b68;
+  font-size: .91rem;
+}
+
+.publication-note {
+  margin-block: 1rem;
+  padding: .85rem 1rem;
+  border-inline-start: .22rem solid #08746e;
+  background: #edf5f4;
+}
+
+.publication-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .65rem 1rem;
+  margin-block: 1.25rem;
+}
+
+main.content .publication-actions p {
+  margin: 0;
+}
+
+.publication-page main.content a.publication-download {
+  display: inline-block;
+  padding: .55rem .95rem;
+  border-radius: .25rem;
+  background: #123b59;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.publication-page main.content a.publication-download:hover {
+  background: #225f7d;
+  color: #fff;
+  text-decoration: underline;
+}
+
+@media (max-width: 620px) {
+  .publication-series,
+  .publication-entry {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .publication-cover {
+    width: min(100%, 12rem);
+  }
+}

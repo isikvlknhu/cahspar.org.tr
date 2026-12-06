@@ -1,0 +1,26 @@
+---
+title: "CGCI-40 Global Database"
+description: "The statistical foundation of ÇAHSPAR Global Monthly and Global Insights."
+body-classes: publication-page
+format:
+  html:
+    css:
+      - styles-editorial-mobile-masthead.css
+      - publications.css
+---
+
+::: {.publication-intro}
+The CGCI-40 brings together 40 indicator codes across 13 dimensions, covering labour markets, working conditions, social protection, inequality and changes in the world of work. It provides the statistical foundation for [Global Monthly](global-monthly.qmd) and [Global Insights](global-insights.qmd).
+:::
+
+## December 2026 audit register
+
+The register records each indicator’s definition, denominator, reference period, geographic scope, source and caveats. It distinguishes projections, historical estimates, country panels and derived measures. The audit used data available through 4 December 2026.
+
+::: {.publication-note}
+**Coverage.** The December 2026 audit reports source-supported values for 39 of 40 indicators. The official series for labour underutilisation (LU4, CGCI-05) was identified, and its global numerical observation remains pending.
+:::
+
+[Download the December 2026 audit register (CSV)](assets/publications/2026-12/CAHSPAR_CGCI40_Dec2026_Audit.csv){.publication-download download="CAHSPAR_CGCI40_Dec2026_Audit.csv"}
+
+The [December 2026 Global Monthly](global-monthly.qmd#december-2026) includes the methods and source register for this issue.
