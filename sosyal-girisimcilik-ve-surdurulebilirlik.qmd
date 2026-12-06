@@ -17,7 +17,7 @@ body-classes: research-page
 
 ### Team Members
 
-- Associate Professor Dr Onur ALTUNTAŞ
+- Associate Professor Dr Onur Altuntaş
 
 :::
 
