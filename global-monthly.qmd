@@ -32,7 +32,7 @@ The Global Labour and Social Policy Monitor follows developments in work, rights
 The inaugural issue examines the quality of employment alongside its prevalence. It brings together evidence on labour markets and purchasing power, collective representation, social protection, inequality and the changing world of work. The issue covers 40 indicator codes across 13 dimensions and documents the reference period and scope of the figures it reports.
 
 ::: {.publication-note}
-**Data availability.** The audit reports source-supported values for 39 of 40 indicators. The global observation for labour underutilisation (LU4, CGCI-05) remains pending. The data cut-off was 4 December 2026.
+**Data availability.** The audit covers 40 indicators. The global observation for labour underutilisation (LU4, CGCI-05) remains pending. The data cut-off was 4 December 2026.
 :::
 
 ::: {.publication-actions}
