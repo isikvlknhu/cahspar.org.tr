@@ -12,7 +12,7 @@
   [ÇAHSPAR First General Assembly Meeting — to be held on Saturday, 14 November 2026 at 14:00 in the Meeting Room of the Association Headquarters. Address: [Kızılırmak Mahallesi 1450. Sokak Hayat Plaza No:16/22 Çankaya/Ankara]{lang=tr}, Türkiye.](cahspar-ilk-genel-kurul-toplantisi.qmd)
 
 - [New]{.new-badge} 18 October 2026  
-  Preparations have begun for the international conference “Sustainable Societies and Social Policy: Pathways for Just and Inclusive Futures”, to be held in Ankara on 29–30 May 2027 as part of the ESD Conference (International Scientific Conference Economic and Social Development) series and the association’s international partnerships. The conference proceedings are to be indexed in Web of Science (WoS). Further details will be shared shortly.
+  Preparations have begun for the international conference “Sustainable Societies and Social Policy: Pathways for Just and Inclusive Futures”, to be held in Ankara on 29–30 May 2027 as part of the ESD Conference (International Scientific Conference Economic and Social Development) series and the association’s international partnerships. Web of Science indexing for the Ankara proceedings has not been confirmed. Further details will be shared shortly.
 
 - [New]{.new-badge} 16 October 2026  
   [Board members Professor Dr Volkan Işık and Professor Dr Mustafa Çağlar Özdemir receive the Best Article Award and Professor Dr Mustafa Çağlar Özdemir receive the Best TextBook Award at the 2026 Social Policy Awards!](sosyal-politika-odulleri-2026.qmd)
