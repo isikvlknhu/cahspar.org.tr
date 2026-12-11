@@ -11,19 +11,17 @@ description: "First call for the Ankara 2027 ESD Conference on sustainable socie
 <article class="ankara-conference" aria-labelledby="ankara-2027">
   <header class="conference-hero">
     <div class="conference-hero-copy">
-      <p class="conference-kicker">International Conferences <span aria-hidden="true">/</span> First Call</p>
-      <p class="conference-city">ESD Conference · Ankara 2027</p>
+      <p class="conference-kicker"><span>ESD Conference · Ankara 2027</span><span class="conference-call-badge">First Call for Papers</span></p>
       <h1 id="ankara-2027">Sustainable Societies and Social Policy</h1>
       <p class="conference-subtitle">Pathways for Just and Inclusive Futures</p>
-      <p class="conference-meta"><time datetime="2027-05-29">29</time>–<time datetime="2027-05-30">30 May 2027</time> <span aria-hidden="true">·</span> Ankara, Türkiye</p>
+      <p class="conference-meta"><span><time datetime="2027-05-29">29</time>–<time datetime="2027-05-30">30 May 2027</time></span> <span aria-hidden="true">·</span> Ankara, Türkiye</p>
       <div class="conference-actions">
-        <a class="conference-cta" href="https://www.esd-conference.com/conference/151">Conference details on ESD <span aria-hidden="true">↗</span></a>
-        <a class="conference-cta conference-cta-secondary" href="#conference-dates">View key dates</a>
+        <a class="conference-cta" href="https://www.esd-conference.com/conference/151">Official ESD conference page <span aria-hidden="true">↗</span></a>
       </div>
     </div>
     <figure class="conference-image">
       <img class="conference-art" src="assets/ankara-2027-illustration.webp" width="1536" height="864" alt="Ankara illustration featuring Anıtkabir, the Hittite Sun Disc Monument, Atakule and Ankara Castle" decoding="async">
-      <figcaption>Ankara, Türkiye · Conference illustration</figcaption>
+      <figcaption>Ankara, Türkiye</figcaption>
     </figure>
   </header>
   <nav class="conference-jumps" aria-label="On this conference page">
@@ -38,13 +36,13 @@ description: "First call for the Ankara 2027 ESD Conference on sustainable socie
     <div>
       <section class="conference-section" id="conference-overview">
         <p class="conference-label">01 / Overview</p>
-        <h2>Making just transitions work in practice</h2>
+        <h2>About the conference</h2>
         <p>How can social policy improve people’s lives as labour markets, welfare systems and local economies change? The Ankara edition of the International Scientific Conference on Economic and Social Development invites research on the institutions, policies and community initiatives that make these transitions fairer.</p>
         <p>ÇAHSPAR is a collaborating partner for the Ankara edition. Professor Dr Volkan Işık (Hacettepe University) chairs the Scientific Committee.</p>
       </section>
       <section class="conference-section" id="conference-themes">
         <p class="conference-label">02 / Research themes</p>
-        <h2>What the call covers</h2>
+        <h2>Research themes</h2>
         <div class="conference-themes">
           <div><h3>Work and skills</h3><p>Job quality, workplace safety, school-to-work transitions and the changing organisation of work.</p></div>
           <div><h3>Welfare and inclusion</h3><p>Social protection, inequality, care, gender equality, disability and migration.</p></div>
@@ -55,220 +53,8 @@ description: "First call for the Ankara 2027 ESD Conference on sustainable socie
         </div>
         <p><a href="https://www.esd-conference.com/conference/151#topics">See the full list of topics on ESD Conference</a>.</p>
       </section>
-      <section class="conference-section" id="conference-committees">
-        <p class="conference-label">03 / Committees</p>
-        <h2>Conference committees</h2>
-        <p>Expand each committee to see its members.</p>
-        <details class="conference-committee">
-          <summary><span>Scientific Committee<small>Chair: Volkan Işık</small></span><span class="committee-count">87 members</span></summary>
-          <ul class="committee-name-list">
-            <li>Sandra Raquel Alves</li>
-            <li>Zoltan Baracskai</li>
-            <li>Ufuk Bingöl</li>
-            <li>Rado Bohinc</li>
-            <li>Sonia Boushaba</li>
-            <li>Domenico Bucella</li>
-            <li>Ivan Burazin</li>
-            <li>Mirela Cristea</li>
-            <li>Nedo Danilovic</li>
-            <li>Darko Dukic</li>
-            <li>Gordana Dukic</li>
-            <li>Ekrem Erdoğan</li>
-            <li>Davor Filipovic</li>
-            <li>Fran Galetic</li>
-            <li>Matjaz Gams</li>
-            <li>Natalia Garcia-Carbonell</li>
-            <li>Mirjana Gligoric Matic</li>
-            <li>Luka Grbic</li>
-            <li>Alexandra Grobelna</li>
-            <li>Anica Hunjet</li>
-            <li>Barbara Huszar</li>
-            <li>Marcelo J. Meirino</li>
-            <li>Gorm Jacobsen</li>
-            <li>Jelena Janjusevic</li>
-            <li>Irena Jankovic</li>
-            <li>William J. Jones</li>
-            <li>Marina Klacmer Calopa</li>
-            <li>Igor Klopotan</li>
-            <li>Mario Konecki</li>
-            <li>Mladen Konecki</li>
-            <li>Irena Konecki</li>
-            <li>Ewa Kozien</li>
-            <li>Marek Kozien</li>
-            <li>Adam Kozien</li>
-            <li>Goran Kozina</li>
-            <li>Dzenan Kulovic</li>
-            <li>Abey Kuruvilla</li>
-            <li>Ana Lorga</li>
-            <li>Mustapha Machrafi</li>
-            <li>Ahmed Maghni</li>
-            <li>Moulay Sadik Maliki</li>
-            <li>Candida Manuel Duarte</li>
-            <li>Ivana Martincevic</li>
-            <li>Jesus Barrena Martinez</li>
-            <li>Eli Marusic</li>
-            <li>Mihaela Mikic</li>
-            <li>Petar Misevic</li>
-            <li>Gorana Jelic Mrcelic</li>
-            <li>Abdelhamid Nechad</li>
-            <li>Gratiela Georgiana Noja</li>
-            <li>Mustafa Çağlar Özdemir</li>
-            <li>Muhammet Serhat Öztürk</li>
-            <li>Brian O&#x27;Hara</li>
-            <li>Arpad Ferenc Papp-Vary</li>
-            <li>Dusko Pavlovic</li>
-            <li>Ivan Peronja</li>
-            <li>Igor Pihir</li>
-            <li>Veljko Plazibat</li>
-            <li>Dinko Primorac</li>
-            <li>Karlis Purmalis</li>
-            <li>Maja Racic</li>
-            <li>Nicholas Recker</li>
-            <li>Dusan Regodic</li>
-            <li>David Resende</li>
-            <li>Douglas Rhein</li>
-            <li>Humberto Ribeiro</li>
-            <li>Maria Rosario Anjos</li>
-            <li>Robert Rybnicek</li>
-            <li>Menekşe Şahin</li>
-            <li>Ante Samodol</li>
-            <li>Süheyla Erikli Selek</li>
-            <li>Dasa Panjakovic Senjic</li>
-            <li>Vesna Sesar</li>
-            <li>Martina Sopta</li>
-            <li>Joanna Stawska</li>
-            <li>Tomas Studzieniecki</li>
-            <li>Toni Susak</li>
-            <li>Daniel Tomic</li>
-            <li>Paula C. R. Vicente</li>
-            <li>Sime Vucetic</li>
-            <li>Luka Vukic</li>
-            <li>Magdalena Wojcik - Jurkiewicz</li>
-            <li>Meltem İnce Yenilmez</li>
-            <li>Andrey Zahariev</li>
-            <li>Mehmet Zanbak</li>
-            <li>Snezana Zivkovic</li>
-          </ul>
-        </details>
-        <details class="conference-committee">
-          <summary><span>Review Committee<small>Chair: Marina Klacmer Calopa</small></span><span class="committee-count">77 members</span></summary>
-          <ul class="committee-name-list">
-            <li>Ana Aleksic</li>
-            <li>Sandra Raquel Alves</li>
-            <li>Ayuba Aminu</li>
-            <li>Mihovil Andjelinovic</li>
-            <li>Josip Arneric</li>
-            <li>Lidija Bagaric</li>
-            <li>Tomislav Bakovic</li>
-            <li>Sanja Blazevic</li>
-            <li>Leonid Bobrov</li>
-            <li>Ruzica Brecic</li>
-            <li>Anita Ceh Casni</li>
-            <li>Rozana Veselica Celic</li>
-            <li>Iryna Chernysh</li>
-            <li>Mirela Cristea</li>
-            <li>Oguz Demir</li>
-            <li>Stjepan Dvorski</li>
-            <li>Robert Fabac</li>
-            <li>Ivica Filipovic</li>
-            <li>Sinisa Franjic</li>
-            <li>Fran Galetic</li>
-            <li>Mirjana Gligoric</li>
-            <li>Tomislav Globan</li>
-            <li>Anita Goltnik Urnaut</li>
-            <li>Tomislav Herceg</li>
-            <li>Irena Jankovic</li>
-            <li>Emina Jerkovic</li>
-            <li>Dafna Kariv</li>
-            <li>Oliver Kesar</li>
-            <li>Hilal Yildirir Keser</li>
-            <li>Martina Dragija Kostic</li>
-            <li>Tatjana Kovac</li>
-            <li>Vladimir Kovsca</li>
-            <li>Eduardo Leite</li>
-            <li>Angelo Maia Cister</li>
-            <li>Katarina Marosevic</li>
-            <li>Vaidotas Matutis</li>
-            <li>Marjana Merkac Skok</li>
-            <li>Daniel Francois Meyer</li>
-            <li>Natanya Meyer</li>
-            <li>Josip Mikulic</li>
-            <li>Ivana Miklosevic</li>
-            <li>Ljubica Milanovic Glavan</li>
-            <li>Guenter Mueller</li>
-            <li>Ivana Nacinovic Braje</li>
-            <li>Zlatko Nedelko</li>
-            <li>Gratiela Georgiana Noja</li>
-            <li>Zsuzsanna Novak</li>
-            <li>Alka Obadic</li>
-            <li>Claudia Ogrean</li>
-            <li>Igor Pihir</li>
-            <li>Najla Podrug</li>
-            <li>Vojko Potocan</li>
-            <li>Dinko Primorac</li>
-            <li>Zeljka Primorac</li>
-            <li>Sanda Renko</li>
-            <li>David Resende</li>
-            <li>Humberto Ribeiro</li>
-            <li>Vlasta Roska</li>
-            <li>Souhaila Said</li>
-            <li>Armando Javier Sanchez Diaz</li>
-            <li>Tomislav Sekur</li>
-            <li>Lorena Skuflic</li>
-            <li>Mirko Smoljic</li>
-            <li>Petar Soric</li>
-            <li>Mario Spremic</li>
-            <li>Matjaz Stor</li>
-            <li>Tomasz Studzieniecki</li>
-            <li>Lejla Tijanic</li>
-            <li>Daniel Tomic</li>
-            <li>Boris Tusek</li>
-            <li>Rebeka Daniela Vlahov</li>
-            <li>Thomas Will</li>
-            <li>Zoran Wittine</li>
-            <li>Grzegorz Zimon</li>
-            <li>Snezana Zivkovic</li>
-            <li>Berislav Zmuk</li>
-          </ul>
-        </details>
-        <details class="conference-committee">
-          <summary><span>Organising Committee<small>Chair: Domagoj Cingula</small></span><span class="committee-count">20 members</span></summary>
-          <ul class="committee-name-list">
-            <li>Sandra Raquel Alves</li>
-            <li>Djani Bunja</li>
-            <li>Marina Klacmer Calopa</li>
-            <li>Rozana Veselica Celic</li>
-            <li>Neven Gladovic</li>
-            <li>Spomenko Kesina</li>
-            <li>Erlino Koscak</li>
-            <li>Mustapha Machrafi</li>
-            <li>Eli Marusic</li>
-            <li>Ivana Miklosevic</li>
-            <li>Abdelhamid Nechad</li>
-            <li>Tomasz Ochinowski</li>
-            <li>Maja Racic</li>
-            <li>Humberto Ribeiro</li>
-            <li>Dasa Panjakovic Senjic</li>
-            <li>Michael Stefulj</li>
-            <li>Tomasz Studzieniecki</li>
-            <li>Rebeka Danijela Vlahov</li>
-            <li>Sime Vucetic</li>
-          </ul>
-        </details>
-      </section>
-      <section class="conference-section" id="conference-partners">
-        <p class="conference-label">04 / Collaboration</p>
-        <h2>Organiser and academic partners</h2>
-        <p>The <a href="https://www.esd-conference.com/">Varazdin Development and Entrepreneurship Agency (VADEA)</a> organises the event through the ESD Conference series, in cooperation with ÇAHSPAR and the following institutions:</p>
-        <ul>
-          <li>Faculty of Management, University of Warsaw, Poland</li>
-          <li>École Nationale de Commerce et de Gestion de Tanger (ENCGT), Abdelmalek Essaâdi University, Morocco</li>
-          <li>Governance, Competitiveness and Public Policies (GOVCOPP), University of Aveiro, Portugal</li>
-        </ul>
-        <p><a href="https://www.esd-conference.com/conference/151">See the official conference page for full details and updates ↗</a></p>
-      </section>
     </div>
-    <aside class="conference-sidebar" aria-label="Conference dates and venue">
+    <div class="conference-sidebar" role="complementary" aria-label="Conference dates and venue">
       <section class="conference-card" id="conference-dates">
         <p class="conference-label">Calendar</p>
         <h2>Key dates</h2>
@@ -292,7 +78,221 @@ description: "First call for the Ankara 2027 ESD Conference on sustainable socie
         </address>
         <p>See the <a href="https://www.esd-conference.com/conference/151">official ESD Conference page</a> for programme updates.</p>
       </section>
-    </aside>
+    </div>
   </div>
+    <section class="conference-section" id="conference-committees">
+      <p class="conference-label">03 / Committees</p>
+      <h2>Conference committees</h2>
+      <section class="conference-committee">
+        <div class="conference-committee-heading"><h3>Scientific Committee</h3><span class="committee-count">87 members</span></div>
+        <p class="committee-chair">Chair: <strong>Volkan Işık</strong></p>
+        <ul class="committee-name-list" role="list">
+          <li>Sandra Raquel Alves</li>
+          <li>Zoltan Baracskai</li>
+          <li>Ufuk Bingöl</li>
+          <li>Rado Bohinc</li>
+          <li>Sonia Boushaba</li>
+          <li>Domenico Bucella</li>
+          <li>Ivan Burazin</li>
+          <li>Mirela Cristea</li>
+          <li>Nedo Danilovic</li>
+          <li>Darko Dukic</li>
+          <li>Gordana Dukic</li>
+          <li>Ekrem Erdoğan</li>
+          <li>Davor Filipovic</li>
+          <li>Fran Galetic</li>
+          <li>Matjaz Gams</li>
+          <li>Natalia Garcia-Carbonell</li>
+          <li>Mirjana Gligoric Matic</li>
+          <li>Luka Grbic</li>
+          <li>Alexandra Grobelna</li>
+          <li>Anica Hunjet</li>
+          <li>Barbara Huszar</li>
+          <li>Marcelo J. Meirino</li>
+          <li>Gorm Jacobsen</li>
+          <li>Jelena Janjusevic</li>
+          <li>Irena Jankovic</li>
+          <li>William J. Jones</li>
+          <li>Marina Klacmer Calopa</li>
+          <li>Igor Klopotan</li>
+          <li>Mario Konecki</li>
+          <li>Mladen Konecki</li>
+          <li>Irena Konecki</li>
+          <li>Ewa Kozien</li>
+          <li>Marek Kozien</li>
+          <li>Adam Kozien</li>
+          <li>Goran Kozina</li>
+          <li>Dzenan Kulovic</li>
+          <li>Abey Kuruvilla</li>
+          <li>Ana Lorga</li>
+          <li>Mustapha Machrafi</li>
+          <li>Ahmed Maghni</li>
+          <li>Moulay Sadik Maliki</li>
+          <li>Candida Manuel Duarte</li>
+          <li>Ivana Martincevic</li>
+          <li>Jesus Barrena Martinez</li>
+          <li>Eli Marusic</li>
+          <li>Mihaela Mikic</li>
+          <li>Petar Misevic</li>
+          <li>Gorana Jelic Mrcelic</li>
+          <li>Abdelhamid Nechad</li>
+          <li>Gratiela Georgiana Noja</li>
+          <li>Mustafa Çağlar Özdemir</li>
+          <li>Muhammet Serhat Öztürk</li>
+          <li>Brian O&#x27;Hara</li>
+          <li>Arpad Ferenc Papp-Vary</li>
+          <li>Dusko Pavlovic</li>
+          <li>Ivan Peronja</li>
+          <li>Igor Pihir</li>
+          <li>Veljko Plazibat</li>
+          <li>Dinko Primorac</li>
+          <li>Karlis Purmalis</li>
+          <li>Maja Racic</li>
+          <li>Nicholas Recker</li>
+          <li>Dusan Regodic</li>
+          <li>David Resende</li>
+          <li>Douglas Rhein</li>
+          <li>Humberto Ribeiro</li>
+          <li>Maria Rosario Anjos</li>
+          <li>Robert Rybnicek</li>
+          <li>Menekşe Şahin</li>
+          <li>Ante Samodol</li>
+          <li>Süheyla Erikli Selek</li>
+          <li>Dasa Panjakovic Senjic</li>
+          <li>Vesna Sesar</li>
+          <li>Martina Sopta</li>
+          <li>Joanna Stawska</li>
+          <li>Tomas Studzieniecki</li>
+          <li>Toni Susak</li>
+          <li>Daniel Tomic</li>
+          <li>Paula C. R. Vicente</li>
+          <li>Sime Vucetic</li>
+          <li>Luka Vukic</li>
+          <li>Magdalena Wojcik - Jurkiewicz</li>
+          <li>Meltem İnce Yenilmez</li>
+          <li>Andrey Zahariev</li>
+          <li>Mehmet Zanbak</li>
+          <li>Snezana Zivkovic</li>
+        </ul>
+      </section>
+      <section class="conference-committee">
+        <div class="conference-committee-heading"><h3>Review Committee</h3><span class="committee-count">77 members</span></div>
+        <p class="committee-chair">Chair: <strong>Marina Klacmer Calopa</strong></p>
+        <ul class="committee-name-list" role="list">
+          <li>Ana Aleksic</li>
+          <li>Sandra Raquel Alves</li>
+          <li>Ayuba Aminu</li>
+          <li>Mihovil Andjelinovic</li>
+          <li>Josip Arneric</li>
+          <li>Lidija Bagaric</li>
+          <li>Tomislav Bakovic</li>
+          <li>Sanja Blazevic</li>
+          <li>Leonid Bobrov</li>
+          <li>Ruzica Brecic</li>
+          <li>Anita Ceh Casni</li>
+          <li>Rozana Veselica Celic</li>
+          <li>Iryna Chernysh</li>
+          <li>Mirela Cristea</li>
+          <li>Oguz Demir</li>
+          <li>Stjepan Dvorski</li>
+          <li>Robert Fabac</li>
+          <li>Ivica Filipovic</li>
+          <li>Sinisa Franjic</li>
+          <li>Fran Galetic</li>
+          <li>Mirjana Gligoric</li>
+          <li>Tomislav Globan</li>
+          <li>Anita Goltnik Urnaut</li>
+          <li>Tomislav Herceg</li>
+          <li>Irena Jankovic</li>
+          <li>Emina Jerkovic</li>
+          <li>Dafna Kariv</li>
+          <li>Oliver Kesar</li>
+          <li>Hilal Yildirir Keser</li>
+          <li>Martina Dragija Kostic</li>
+          <li>Tatjana Kovac</li>
+          <li>Vladimir Kovsca</li>
+          <li>Eduardo Leite</li>
+          <li>Angelo Maia Cister</li>
+          <li>Katarina Marosevic</li>
+          <li>Vaidotas Matutis</li>
+          <li>Marjana Merkac Skok</li>
+          <li>Daniel Francois Meyer</li>
+          <li>Natanya Meyer</li>
+          <li>Josip Mikulic</li>
+          <li>Ivana Miklosevic</li>
+          <li>Ljubica Milanovic Glavan</li>
+          <li>Guenter Mueller</li>
+          <li>Ivana Nacinovic Braje</li>
+          <li>Zlatko Nedelko</li>
+          <li>Gratiela Georgiana Noja</li>
+          <li>Zsuzsanna Novak</li>
+          <li>Alka Obadic</li>
+          <li>Claudia Ogrean</li>
+          <li>Igor Pihir</li>
+          <li>Najla Podrug</li>
+          <li>Vojko Potocan</li>
+          <li>Dinko Primorac</li>
+          <li>Zeljka Primorac</li>
+          <li>Sanda Renko</li>
+          <li>David Resende</li>
+          <li>Humberto Ribeiro</li>
+          <li>Vlasta Roska</li>
+          <li>Souhaila Said</li>
+          <li>Armando Javier Sanchez Diaz</li>
+          <li>Tomislav Sekur</li>
+          <li>Lorena Skuflic</li>
+          <li>Mirko Smoljic</li>
+          <li>Petar Soric</li>
+          <li>Mario Spremic</li>
+          <li>Matjaz Stor</li>
+          <li>Tomasz Studzieniecki</li>
+          <li>Lejla Tijanic</li>
+          <li>Daniel Tomic</li>
+          <li>Boris Tusek</li>
+          <li>Rebeka Daniela Vlahov</li>
+          <li>Thomas Will</li>
+          <li>Zoran Wittine</li>
+          <li>Grzegorz Zimon</li>
+          <li>Snezana Zivkovic</li>
+          <li>Berislav Zmuk</li>
+        </ul>
+      </section>
+      <section class="conference-committee">
+        <div class="conference-committee-heading"><h3>Organising Committee</h3><span class="committee-count">20 members</span></div>
+        <p class="committee-chair">Chair: <strong>Domagoj Cingula</strong></p>
+        <ul class="committee-name-list" role="list">
+          <li>Sandra Raquel Alves</li>
+          <li>Djani Bunja</li>
+          <li>Marina Klacmer Calopa</li>
+          <li>Rozana Veselica Celic</li>
+          <li>Neven Gladovic</li>
+          <li>Spomenko Kesina</li>
+          <li>Erlino Koscak</li>
+          <li>Mustapha Machrafi</li>
+          <li>Eli Marusic</li>
+          <li>Ivana Miklosevic</li>
+          <li>Abdelhamid Nechad</li>
+          <li>Tomasz Ochinowski</li>
+          <li>Maja Racic</li>
+          <li>Humberto Ribeiro</li>
+          <li>Dasa Panjakovic Senjic</li>
+          <li>Michael Stefulj</li>
+          <li>Tomasz Studzieniecki</li>
+          <li>Rebeka Danijela Vlahov</li>
+          <li>Sime Vucetic</li>
+        </ul>
+      </section>
+    </section>
+    <section class="conference-section" id="conference-partners">
+      <p class="conference-label">04 / Collaboration</p>
+      <h2>Organiser and academic partners</h2>
+      <p>The <a href="https://www.esd-conference.com/">Varazdin Development and Entrepreneurship Agency (VADEA)</a> organises the event through the ESD Conference series, in cooperation with ÇAHSPAR and the following institutions:</p>
+      <ul>
+        <li>Faculty of Management, University of Warsaw, Poland</li>
+        <li>École Nationale de Commerce et de Gestion de Tanger (ENCGT), Abdelmalek Essaâdi University, Morocco</li>
+        <li>Governance, Competitiveness and Public Policies (GOVCOPP), University of Aveiro, Portugal</li>
+      </ul>
+      <p><a href="https://www.esd-conference.com/conference/151">See the official conference page for full details and updates ↗</a></p>
+    </section>
 </article>
 ```
