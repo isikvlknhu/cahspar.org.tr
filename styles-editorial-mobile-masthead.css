@@ -557,7 +557,7 @@ body.conferences-page #quarto-content > main.content { padding-top: clamp(1.5rem
 .conference-label { text-transform: uppercase; }
 .event-kind { display: inline-block; background: #eaf2ed; padding: .17rem .46rem; text-transform: uppercase; letter-spacing: .08em; }
 .ankara-conference .event-heading h1 { margin: 0; font-size: clamp(1.95rem, 3.6vw, 3.1rem); line-height: 1.07; max-width: 23ch; }
-.ankara-conference .event-subtitle { display: block; margin: .42rem 0 .66rem; color: var(--brand-blue-2); font-family: "Segoe UI", sans-serif; font-size: clamp(1rem, 1.8vw, 1.26rem); letter-spacing: 0; line-height: 1.4; }
+.ankara-conference .event-subtitle { margin: .42rem 0 .66rem; color: var(--brand-blue-2); font-size: clamp(1rem, 1.8vw, 1.26rem); line-height: 1.4; }
 .ankara-conference .event-call { margin: 0; color: var(--brand-blue); font-size: .82rem; font-weight: 650; }
 .event-facts { margin: 0; padding: .1rem 0 .05rem clamp(.9rem, 2.4vw, 1.85rem); border-left: 1px solid var(--rule); display: flex; flex-direction: column; justify-content: center; gap: .63rem; }
 .event-facts dt { color: #365e52; text-transform: uppercase; letter-spacing: .085em; font-size: .69rem; }
@@ -573,12 +573,10 @@ body.conferences-page #quarto-content > main.content { padding-top: clamp(1.5rem
 .conferences-page .ankara-conference h2 { padding-bottom: 0; border: 0; margin: 0 0 .62rem; color: var(--brand-blue); font-size: clamp(1.45rem, 2.5vw, 2.05rem); }
 .ankara-conference .conference-section { padding-bottom: 1.1rem; margin-bottom: 1.45rem; border-bottom: 1px solid var(--rule); }
 .ankara-conference .conference-section p:last-child { margin-bottom: 0; }
-.event-topic-track { padding: .7rem 0; border-top: 1px solid var(--rule); }
-.event-topic-track-featured { padding: .85rem 1rem; background: var(--surface); border-top: 2px solid var(--brand-green); }
-.ankara-conference .event-topic-track h3 { margin: 0 0 .48rem; font-size: 1.04rem; }
-.event-topic-list { columns: 3 14rem; column-gap: 2.2rem; margin: 0; padding-left: 1.15rem; font-size: .875rem; line-height: 1.55; }
-.ankara-conference .event-topic-list li { break-inside: avoid; margin: 0 0 .32rem; }
-@media (max-width: 520px) { .event-topic-list { columns: 1; } }
+.conference-themes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem 1.4rem; margin: .9rem 0 1rem; }
+.conference-themes > div { border-top: 1px solid var(--rule); padding-top: .52rem; }
+.ankara-conference .conference-themes h3 { margin: 0 0 .2rem; font-size: .96rem; }
+.ankara-conference .conference-themes p { margin: 0; font-size: .9rem; line-height: 1.5; }
 .conference-card { margin-bottom: .85rem; padding: .85rem 1rem; border: 1px solid var(--rule); border-top: 2px solid var(--brand-green); background: var(--surface); }
 .ankara-conference .conference-card h2 { font-size: 1.38rem; }
 .conference-card dl { margin: 0 0 .5rem; }
@@ -624,3 +622,13 @@ body.conferences-page #quarto-content > main.content { padding-top: clamp(1.5rem
 .conference-source-link { position: relative; z-index: 1; }
 .announcement-list a.conference-announcement-link:hover,
 .announcement-list a.conference-source-link:hover { text-decoration: underline; }
+
+/* Keep the earlier event layout; add the full topic directory below its compact index. */
+.ankara-conference .event-subtitle { display: block; font-family: "Segoe UI", sans-serif; letter-spacing: 0; }
+.conference-themes h3 a { text-decoration: none; }
+.conference-themes h3 a:hover { text-decoration: underline; }
+.event-topic-track { padding: .7rem 0; border-top: 1px solid var(--rule); }
+.ankara-conference .event-topic-track h3 { margin: 0 0 .45rem; font-size: 1.01rem; }
+.event-topic-list { columns: 3 14rem; column-gap: 2rem; margin: 0; padding-inline-start: 1.1rem; font-size: .875rem; line-height: 1.55; }
+.ankara-conference .event-topic-list li { break-inside: avoid; margin: 0 0 .28rem; }
+@media (max-width: 520px) { .event-topic-list { columns: 1; } }

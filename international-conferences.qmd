@@ -39,10 +39,18 @@ description: "First call for the Ankara 2027 ESD Conference on sustainable socie
   <div class="conference-layout">
     <div>
       <section class="conference-section" id="conference-overview">
-        <p class="conference-label">01 / Conference overview</p>
         <h2>About the conference</h2>
         <p>We are happy to announce the First Call for the International Scientific Conference on Economic and Social Development "Sustainable Societies and Social Policy: Pathways for Just and Inclusive Futures". Topics are focused, but not limited to recent challenges in modern national economies and business enterprises.</p>
         <p><strong>In cooperation with:</strong> <a href="https://cahspar.org.tr/">CAHSPAR</a>, <a href="http://www.wz.uw.edu.pl/en">Faculty of Management University of Warsaw</a>, <a href="https://encgt.ma/">ENCGT - Ecole Nationale de Commerce et de Gestion de Tanger / Abdelmalek Essaadi University, Morocco</a> and <a href="https://govcopp.ua.pt/">GOVCOPP, University of Aveiro, Portugal</a></p>
+      </section>
+      <section class="conference-section" id="conference-themes">
+        <h2>Conference Topics</h2>
+        <div class="conference-themes">
+          <div><h3><a href="#event-track-1">Sustainable Societies and Social Policy: Pathways for Just and Inclusive Futures</a></h3><p>21 topics</p></div>
+          <div><h3><a href="#event-track-2">Globalization and Challenges of the Modern World</a></h3><p>8 topics</p></div>
+          <div><h3><a href="#event-track-3">Enterprise in Turbulent Environment</a></h3><p>12 topics</p></div>
+          <div><h3><a href="#event-track-4">Entrepreneurship Caught Between Creativity and Bureaucracy</a></h3><p>3 topics</p></div>
+        </div>
       </section>
       <section class="conference-section event-programme" id="conference-programme">
         <h2>Programme</h2>
@@ -76,9 +84,8 @@ description: "First call for the Ankara 2027 ESD Conference on sustainable socie
       </section>
     </div>
   </div>
-  <section class="conference-section event-topics" id="conference-themes">
-    <p class="conference-label">02 / Call for papers</p>
-    <h2>Conference Topics</h2>
+    <section class="conference-section event-topics" id="conference-topic-list">
+    <h2>Full list of conference topics</h2>
     <section class="event-topic-track event-topic-track-featured" aria-labelledby="event-track-1">
       <h3 id="event-track-1">Sustainable Societies and Social Policy: Pathways for Just and Inclusive Futures</h3>
       <ul class="event-topic-list">
