@@ -30,6 +30,7 @@ description: "First call for the Ankara 2027 ESD Conference on sustainable socie
     <a href="#conference-overview">Overview</a>
     <a href="#conference-themes">Themes</a>
     <a href="#conference-dates">Key dates</a>
+    <a href="#conference-venue">Venue</a>
     <a href="#conference-committees">Committees</a>
     <a href="#conference-partners">Partners</a>
   </nav>
@@ -281,10 +282,15 @@ description: "First call for the Ankara 2027 ESD Conference on sustainable socie
         </dl>
         <p><a href="https://www.esd-conference.com/conference/151#deadlines">Full schedule and updates</a></p>
       </section>
-      <section class="conference-card">
-        <p class="conference-label">Location</p>
-        <h2>Ankara, Türkiye</h2>
-        <p>The venue and detailed programme have not yet been announced. Check the <a href="https://www.esd-conference.com/conference/151">official event page</a> for updates.</p>
+      <section class="conference-card" id="conference-venue">
+        <p class="conference-label">Conference venue</p>
+        <h2>Hayat Plaza</h2>
+        <address>
+          <strong>Working Life and Social Policy Research Association (ÇAHSPAR)</strong><br>
+          Kızılırmak Mahallesi, 1450. Sokak, No: 16/22<br>
+          Çankaya, Ankara, Türkiye
+        </address>
+        <p>See the <a href="https://www.esd-conference.com/conference/151">official ESD Conference page</a> for programme updates.</p>
       </section>
     </aside>
   </div>
