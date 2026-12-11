@@ -28,7 +28,7 @@ description: "First call for the Ankara 2027 ESD Conference on sustainable socie
     </div>
   </header>
   <nav class="conference-jumps" aria-label="On this conference page">
-    <a href="#conference-overview">Description</a>
+    <a href="#conference-overview">About the conference</a>
     <a href="#conference-themes">Conference Topics</a>
     <a href="#conference-dates">Key dates</a>
     <a href="#conference-venue">Venue</a>
@@ -40,9 +40,9 @@ description: "First call for the Ankara 2027 ESD Conference on sustainable socie
     <div>
       <section class="conference-section" id="conference-overview">
         <p class="conference-label">01 / Conference overview</p>
-        <h2>Description</h2>
-        <p>How can social policy improve people’s lives as labour markets, welfare systems and local economies change? The Ankara edition of the International Scientific Conference on Economic and Social Development invites research on the institutions, policies and community initiatives that make these transitions fairer.</p>
-        <p>ÇAHSPAR is a collaborating partner for the Ankara edition. Professor Dr Volkan Işık (Hacettepe University) chairs the Scientific Committee.</p>
+        <h2>About the conference</h2>
+        <p>We are happy to announce the First Call for the International Scientific Conference on Economic and Social Development "Sustainable Societies and Social Policy: Pathways for Just and Inclusive Futures". Topics are focused, but not limited to recent challenges in modern national economies and business enterprises.</p>
+        <p><strong>In cooperation with:</strong> <a href="https://cahspar.org.tr/">CAHSPAR</a>, <a href="http://www.wz.uw.edu.pl/en">Faculty of Management University of Warsaw</a>, <a href="https://encgt.ma/">ENCGT - Ecole Nationale de Commerce et de Gestion de Tanger / Abdelmalek Essaadi University, Morocco</a> and <a href="https://govcopp.ua.pt/">GOVCOPP, University of Aveiro, Portugal</a></p>
       </section>
       <section class="conference-section event-programme" id="conference-programme">
         <h2>Programme</h2>
