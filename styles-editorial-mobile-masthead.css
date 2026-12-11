@@ -481,36 +481,91 @@ main.content .research-team h3 { font-size: .9rem; margin: 1.25rem 0 .8rem; }
 body.conferences-page #quarto-content > main.content { padding-top: clamp(1.5rem, 3.4vw, 3.25rem) !important; }
 .ankara-conference { display: block; width: 100%; min-width: 0; max-width: 1100px; margin-inline: auto; }
 .ankara-conference [id] { scroll-margin-top: 7rem; }
-.conference-hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 230px);
-  gap: clamp(1.15rem, 4.5vw, 3.75rem);
+.event-masthead { position: relative; }
+.event-banner {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
   align-items: center;
-  padding: clamp(1.15rem, 3.3vw, 2.5rem);
-  background: #f5f7f5;
-  border-top: 3px solid var(--brand-green);
-  border-bottom: 1px solid var(--rule);
+  gap: 1rem;
+  overflow: hidden;
+  min-width: 0;
+  margin: 0;
+  padding: 1rem 1.6rem 2.35rem clamp(1.2rem, 4vw, 3.25rem);
+  background:
+    radial-gradient(ellipse at 78% 160%, rgba(123,164,150,.35), transparent 58%),
+    linear-gradient(115deg,#123b59,#164959);
+  border-bottom: 3px solid #729786;
 }
-.ankara-conference .conference-kicker, .conference-label {
-  font-size: .72rem;
+.event-banner::before {
+  content: "";
+  position: absolute;
+  width: 30rem;
+  height: 12rem;
+  right: 16%;
+  top: -7.75rem;
+  border: 1px solid rgba(214,234,225,.21);
+  border-radius: 50%;
+  box-shadow: 0 22px 0 -1px #173e50, 0 23px 0 0 rgba(214,234,225,.17), 0 46px 0 -1px #173e50, 0 47px 0 0 rgba(214,234,225,.12);
+  transform: rotate(-9deg);
+  pointer-events: none;
+}
+.event-banner-mark {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: .1rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.16rem, 2.2vw, 1.85rem);
+  color: white;
+  line-height: 1.18;
+}
+.event-banner-mark span:last-child {
+  font-family: "Segoe UI", sans-serif;
+  font-size: .70rem;
+  line-height: 1.45;
+  font-weight: 650;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: #cfe2da;
+}
+.event-banner .conference-art { position: relative; display: block; width: min(34%, 230px); height: auto; margin: 0; border: 1px solid #adc3bb; }
+.event-heading {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(235px,.47fr);
+  gap: clamp(1rem, 3.3vw, 2.4rem);
+  align-items: stretch;
+  margin: -1.35rem clamp(.75rem, 2vw, 1.55rem) 0;
+  padding: clamp(1.05rem, 2.6vw, 1.95rem);
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--brand-green);
+}
+.ankara-conference .event-kicker, .conference-label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem .65rem;
+  font-size: .73rem;
   line-height: 1.45;
   font-weight: 750;
-  letter-spacing: .09em;
-  text-transform: uppercase;
+  letter-spacing: .06em;
   color: #365e52;
 }
-.ankara-conference .conference-kicker { display: flex; flex-wrap: wrap; gap: .45rem .75rem; align-items: center; margin: 0 0 .7rem; }
-.conference-call-badge { display: inline-block; padding: .16rem .45rem; border: 1px solid #c6d8cf; color: #365e52; font-size: .66rem; letter-spacing: .06em; }
-.ankara-conference .conference-hero h1 { font-size: clamp(2rem, 4vw, 3.45rem); line-height: 1.06; max-width: 22ch; margin: 0; }
-.ankara-conference .conference-subtitle { margin: .45rem 0 .85rem; color: var(--brand-blue-2); font-size: clamp(1rem, 2vw, 1.35rem); line-height: 1.4; }
-.ankara-conference .conference-meta { display: flex; flex-wrap: wrap; column-gap: .5rem; margin: 0 0 .95rem; color: var(--brand-blue); font-size: .92rem; font-weight: 700; }
-.conference-meta > span:first-of-type { white-space: nowrap; }
-.conference-hero a.conference-cta { display: inline-flex; align-items: center; gap: .35em; padding: .48rem .72rem; background: var(--brand-blue); color: #fff; font-weight: 700; font-size: .82rem; line-height: 1.4; text-decoration: none; border-radius: 2px; }
-.conference-hero a.conference-cta:hover { background: var(--brand-blue-2); text-decoration: underline; }
-.conference-image { width: 100%; max-width: 230px; margin: 0; }
-.conference-image .conference-art { display: block; width: 100%; height: auto; margin: 0; border: 1px solid #cdd8d2; }
-.conference-image figcaption { margin-top: .3rem; color: #495c64; font-size: .73rem; line-height: 1.4; }
-.conference-jumps { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.35rem; padding: .65rem 0; border-bottom: 1px solid var(--rule); }
+.ankara-conference .event-kicker { margin: 0 0 .58rem; }
+.conference-label { text-transform: uppercase; }
+.event-kind { display: inline-block; background: #eaf2ed; padding: .17rem .46rem; text-transform: uppercase; letter-spacing: .08em; }
+.ankara-conference .event-heading h1 { margin: 0; font-size: clamp(1.95rem, 3.6vw, 3.1rem); line-height: 1.07; max-width: 23ch; }
+.ankara-conference .event-subtitle { margin: .42rem 0 .66rem; color: var(--brand-blue-2); font-size: clamp(1rem, 1.8vw, 1.26rem); line-height: 1.4; }
+.ankara-conference .event-call { margin: 0; color: var(--brand-blue); font-size: .82rem; font-weight: 650; }
+.event-facts { margin: 0; padding: .1rem 0 .05rem clamp(.9rem, 2.4vw, 1.85rem); border-left: 1px solid var(--rule); display: flex; flex-direction: column; justify-content: center; gap: .63rem; }
+.event-facts dt { color: #365e52; text-transform: uppercase; letter-spacing: .085em; font-size: .69rem; }
+.event-facts dd { margin: 0; color: var(--brand-blue); font-size: .9rem; font-weight: 650; line-height: 1.45; }
+.event-facts a { text-underline-offset: .2em; }
+.event-facts .event-cta { display: inline-block; margin-top: .22rem; padding: .49rem .67rem; background: var(--brand-blue); color: #fff; font-size: .8rem; line-height: 1.35; text-decoration: none; border-radius: 2px; }
+.event-facts .event-cta:hover { text-decoration: underline; background: var(--brand-blue-2); }
+.conference-jumps { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.35rem; padding: .65rem 0; margin-top: .4rem; border-bottom: 1px solid var(--rule); }
 .conference-jumps a { color: var(--brand-blue); font-size: .83rem; font-weight: 700; text-decoration: none; }
 .conference-jumps a:hover { text-decoration: underline; }
 .conference-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(230px, .43fr); gap: clamp(1.5rem, 5vw, 3.5rem); align-items: start; margin-top: 1.65rem; }
@@ -538,14 +593,17 @@ body.conferences-page #quarto-content > main.content { padding-top: clamp(1.5rem
 .committee-name-list { columns: 5 9.5rem; column-gap: 1.3rem; padding: 0; margin: 0; list-style: none; font-size: .84rem; line-height: 1.45; }
 .ankara-conference .committee-name-list li { break-inside: avoid; margin: 0 0 .22rem; }
 @media (max-width: 760px) {
-  .conference-hero { grid-template-columns: minmax(0, 1fr) minmax(0, 150px); gap: .9rem; }
+  .event-heading { grid-template-columns: minmax(0, 1fr) minmax(0, .56fr); }
+  .event-banner .conference-art { width: min(37%, 195px); }
   .conference-layout { grid-template-columns: minmax(0, 1fr); gap: .6rem; }
   .conference-sidebar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
   .committee-name-list { columns: 3 8.3rem; column-gap: .8rem; }
 }
 @media (max-width: 520px) {
-  .conference-hero { grid-template-columns: minmax(0, 1fr); }
-  .conference-image { max-width: 160px; }
+  .event-banner { padding: .75rem .9rem 1.6rem; }
+  .event-banner .conference-art { width: min(42%, 145px); }
+  .event-heading { grid-template-columns: minmax(0,1fr); gap: .8rem; margin: -.8rem .45rem 0; }
+  .event-facts { padding: .7rem 0 0; border-left: 0; border-top: 1px solid var(--rule); }
   .conference-sidebar { grid-template-columns: minmax(0, 1fr); }
   .conference-jumps { gap: .25rem .82rem; }
   .committee-name-list { columns: 2; }

@@ -9,39 +9,42 @@ description: "First call for the Ankara 2027 ESD Conference on sustainable socie
 
 ```{=html}
 <article class="ankara-conference" aria-labelledby="ankara-2027">
-  <header class="conference-hero">
-    <div class="conference-hero-copy">
-      <p class="conference-kicker"><span>ESD Conference · Ankara 2027</span><span class="conference-call-badge">First Call for Papers</span></p>
-      <h1 id="ankara-2027">Sustainable Societies and Social Policy</h1>
-      <p class="conference-subtitle">Pathways for Just and Inclusive Futures</p>
-      <p class="conference-meta"><span><time datetime="2027-05-29">29</time>–<time datetime="2027-05-30">30 May 2027</time></span> <span aria-hidden="true">·</span> Ankara, Türkiye</p>
-      <div class="conference-actions">
-        <a class="conference-cta" href="https://www.esd-conference.com/conference/151">Official ESD conference page <span aria-hidden="true">↗</span></a>
-      </div>
-    </div>
-    <figure class="conference-image">
+  <header class="event-masthead">
+    <div class="event-banner">
+      <div class="event-banner-mark" aria-hidden="true"><span>ÇAHSPAR</span><span>International Conferences</span></div>
       <img class="conference-art" src="assets/ankara-2027-illustration.webp" width="1536" height="864" alt="Ankara illustration featuring Anıtkabir, the Hittite Sun Disc Monument, Atakule and Ankara Castle" decoding="async">
-      <figcaption>Ankara, Türkiye</figcaption>
-    </figure>
+    </div>
+    <div class="event-heading">
+      <div class="event-heading-main">
+        <p class="event-kicker"><span class="event-kind">Conference</span><span>Series: ESD Conference</span></p>
+        <h1 id="ankara-2027">Sustainable Societies and Social Policy</h1>
+        <p class="event-subtitle">Pathways for Just and Inclusive Futures</p>
+        <p class="event-call">Ankara 2027 <span aria-hidden="true">·</span> First Call for Papers</p>
+      </div>
+      <dl class="event-facts" aria-label="Event at a glance">
+        <div><dt>When</dt><dd><time datetime="2027-05-29">29</time>–<time datetime="2027-05-30">30 May 2027</time></dd></div>
+        <div><dt>Where</dt><dd><a href="#conference-venue">Hayat Plaza, Çankaya, Ankara</a></dd></div>
+        <div class="event-facts-cta"><dt class="visually-hidden">Official source</dt><dd><a class="event-cta" href="https://www.esd-conference.com/conference/151">Official conference page <span aria-hidden="true">↗</span></a></dd></div>
+      </dl>
+    </div>
   </header>
   <nav class="conference-jumps" aria-label="On this conference page">
-    <a href="#conference-overview">Overview</a>
+    <a href="#conference-overview">Description</a>
     <a href="#conference-themes">Themes</a>
     <a href="#conference-dates">Key dates</a>
     <a href="#conference-venue">Venue</a>
+    <a href="#conference-programme">Programme</a>
     <a href="#conference-committees">Committees</a>
     <a href="#conference-partners">Partners</a>
   </nav>
   <div class="conference-layout">
     <div>
       <section class="conference-section" id="conference-overview">
-        <p class="conference-label">01 / Overview</p>
-        <h2>About the conference</h2>
+        <h2>Description</h2>
         <p>How can social policy improve people’s lives as labour markets, welfare systems and local economies change? The Ankara edition of the International Scientific Conference on Economic and Social Development invites research on the institutions, policies and community initiatives that make these transitions fairer.</p>
         <p>ÇAHSPAR is a collaborating partner for the Ankara edition. Professor Dr Volkan Işık (Hacettepe University) chairs the Scientific Committee.</p>
       </section>
       <section class="conference-section" id="conference-themes">
-        <p class="conference-label">02 / Research themes</p>
         <h2>Research themes</h2>
         <div class="conference-themes">
           <div><h3>Work and skills</h3><p>Job quality, workplace safety, school-to-work transitions and the changing organisation of work.</p></div>
@@ -53,11 +56,16 @@ description: "First call for the Ankara 2027 ESD Conference on sustainable socie
         </div>
         <p><a href="https://www.esd-conference.com/conference/151#topics">See the full list of topics on ESD Conference</a>.</p>
       </section>
+      <section class="conference-section event-programme" id="conference-programme">
+        <h2>Programme</h2>
+        <p>Visit the organiser’s Ankara 2027 page for the latest programme, submission guidance and conference updates.</p>
+        <p><a href="https://www.esd-conference.com/conference/151#program">Programme on ESD Conference <span aria-hidden="true">↗</span></a></p>
+      </section>
     </div>
     <div class="conference-sidebar" role="complementary" aria-label="Conference dates and venue">
       <section class="conference-card" id="conference-dates">
         <p class="conference-label">Calendar</p>
-        <h2>Key dates</h2>
+        <h2>Dates and deadlines</h2>
         <dl>
           <div><dt><time datetime="2027-05-05">5 May</time></dt><dd>Abstract submission</dd></div>
           <div><dt><time datetime="2027-05-10">10 May</time></dt><dd>Abstract decisions</dd></div>
@@ -81,7 +89,6 @@ description: "First call for the Ankara 2027 ESD Conference on sustainable socie
     </div>
   </div>
     <section class="conference-section" id="conference-committees">
-      <p class="conference-label">03 / Committees</p>
       <h2>Conference committees</h2>
       <section class="conference-committee">
         <div class="conference-committee-heading"><h3>Scientific Committee</h3><span class="committee-count">87 members</span></div>
@@ -284,7 +291,6 @@ description: "First call for the Ankara 2027 ESD Conference on sustainable socie
       </section>
     </section>
     <section class="conference-section" id="conference-partners">
-      <p class="conference-label">04 / Collaboration</p>
       <h2>Organiser and academic partners</h2>
       <p>The <a href="https://www.esd-conference.com/">Varazdin Development and Entrepreneurship Agency (VADEA)</a> organises the event through the ESD Conference series, in cooperation with ÇAHSPAR and the following institutions:</p>
       <ul>
