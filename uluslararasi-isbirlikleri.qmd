@@ -21,8 +21,16 @@ References to international organisations describe our research interests and so
 
 ## Current Partnerships
 
-**18 October 2026**
-
-### [ESD Conference – Ankara, 29–30 May 2027](https://www.esd-conference.com/)
-
-Preparations have begun for the international conference “Sustainable Societies and Social Policy: Pathways for Just and Inclusive Futures”, to be held in Ankara on 29–30 May 2027 as part of the ESD Conference (International Scientific Conference Economic and Social Development) series and the association’s international partnerships. The conference proceedings are to be indexed in Web of Science (WoS). Further details will be shared shortly.
+```{=html}
+<article class="esd-partner-card" aria-labelledby="esd-partner-title">
+  <a class="esd-partner-mark" href="https://www.esd-conference.com/">
+    <img src="assets/esd-conference-logo.jpg" width="69" height="82" alt="ESD Conference website">
+  </a>
+  <div>
+    <p class="conference-label">01 / Conference partner</p>
+    <h3 id="esd-partner-title">International Scientific Conference on Economic and Social Development (ESD Conference)</h3>
+    <p>ÇAHSPAR is a collaborating partner for <strong>Ankara 2027</strong>, the 29–30 May edition of the ESD Conference series organised by the Varazdin Development and Entrepreneurship Agency.</p>
+    <p class="esd-partner-links"><a href="https://www.esd-conference.com/">Official website ↗</a><a href="international-conferences.html">Ankara 2027 conference details →</a></p>
+  </div>
+</article>
+```

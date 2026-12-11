@@ -476,3 +476,92 @@ main.content .research-team h3 { font-size: .9rem; margin: 1.25rem 0 .8rem; }
 .research-team-leads img { width: 64px; height: 64px; object-fit: cover; flex: none; border-radius: 4px; }
 .research-team-leads a { font-size: .94rem; font-weight: 600; line-height: 1.6; text-decoration: none; }
 .research-team-leads a:hover { text-decoration: underline; }
+
+/* Ankara 2027: a dedicated event layout within the ÇAHSPAR visual identity. */
+.ankara-conference { max-width: 1240px; margin: 0 auto 3rem; }
+.ankara-conference [id] { scroll-margin-top: 7rem; }
+.conference-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(230px, 1fr);
+  align-items: center;
+  gap: clamp(1.25rem, 4vw, 3.5rem);
+  padding: clamp(1.4rem, 5vw, 4rem);
+  color: #f5f7f2;
+  background: linear-gradient(122deg, #122c3e, #1a4655);
+  border-bottom: 5px solid #83ac99;
+}
+.conference-kicker, .conference-label {
+  margin: 0 0 .55rem;
+  font-size: .75rem;
+  font-weight: 750;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.conference-kicker { color: #f3d99e; }
+.conference-kicker span { padding-inline: .15em; }
+.conference-label { color: #365e52; }
+.conference-city { margin: 1rem 0 .42rem; color: #d3e4e1; font-weight: 650; }
+.ankara-conference .conference-hero h1 {
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: clamp(2rem, 4.5vw, 4.2rem);
+  font-weight: 500;
+  letter-spacing: -.04em;
+  line-height: 1.04;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.conference-subtitle { font-size: clamp(1.06rem, 2.1vw, 1.62rem); line-height: 1.35; margin: .8rem 0 1.2rem; color: #d9ede4; }
+.conference-meta { font-weight: 700; margin: 0 0 1.2rem; }
+.conference-meta span { padding-inline: .2em; }
+.conference-actions, .conference-jumps, .esd-partner-links { display: flex; flex-wrap: wrap; gap: .65rem 1rem; }
+.conference-hero a.conference-cta { display: inline-flex; align-items: center; gap: .35em; border: 1px solid #e4f0e7; border-radius: .25rem; padding: .55rem .85rem; background: #e4f0e7; color: #183848; font-weight: 700; font-size: .88rem; text-decoration: none; }
+.conference-hero a.conference-cta-secondary { color: #f3fffa; background: transparent; border-color: #adccc3; }
+.conference-hero a.conference-cta:hover { text-decoration: underline; }
+.conference-image { margin: 0; }
+.conference-art { display: block; width: 100%; height: auto; border: 1px solid #aec7ba; }
+.conference-image figcaption { margin: .55rem 0 0; color: #d3e4e1; font-size: .75rem; letter-spacing: .035em; }
+.conference-jumps { padding: .8rem clamp(.75rem, 3vw, 2rem); background: #edf4ef; border: 1px solid #d7e5dd; }
+.conference-jumps a { color: #153e50; font-size: .88rem; font-weight: 700; }
+.conference-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(250px, .56fr); align-items: start; gap: clamp(1.4rem, 4vw, 3.5rem); margin-top: 2rem; }
+.conference-section { margin: 0 0 2rem; padding-bottom: 1rem; border-bottom: 1px solid var(--rule); }
+.ankara-conference h2 { color: var(--brand-blue); font-family: Georgia, serif; font-weight: 500; padding: 0; border: 0; margin: 0 0 .8rem; font-size: clamp(1.45rem, 3vw, 2.25rem); }
+.conference-themes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; margin: 1rem 0; }
+.conference-themes > div { background: #f3f6f4; border-left: 3px solid #85a998; padding: .8rem 1rem; }
+.ankara-conference .conference-themes h3 { font-size: 1.04rem; margin: 0 0 .4rem; color: var(--brand-blue); }
+.conference-themes p, .conference-card p:last-child, .esd-partner-card p:last-child { margin-bottom: 0; }
+.conference-card { margin-bottom: 1rem; padding: clamp(1rem, 3vw, 1.65rem); border: 1px solid #dae6dd; border-top: 3px solid #709981; background: #f3f7f3; }
+.conference-card dl div { display: grid; grid-template-columns: minmax(5rem, auto) 1fr; gap: .65rem; border-bottom: 1px solid #dbe5de; padding-block: .55rem; font-size: .92rem; }
+.conference-card dt { color: var(--brand-blue); }
+.conference-card dd { margin: 0; }
+.conference-committee { border: 1px solid #dbe6df; background: #f3f7f4; margin: .65rem 0; }
+.conference-committee summary { cursor: pointer; display: flex; align-items: center; gap: .7rem; padding: .7rem .9rem; color: var(--brand-blue); font-weight: 750; line-height: 1.4; }
+.conference-committee summary::before { content: "+"; font-size: 1.35em; align-self: start; line-height: 1.05; }
+.conference-committee[open] summary::before { content: "−"; }
+.conference-committee summary::-webkit-details-marker { display: none; }
+.conference-committee summary small { display: block; color: #365e52; font-weight: 650; }
+.committee-count { margin-inline-start: auto; white-space: nowrap; color: #365e52; font-size: .76rem; }
+.committee-name-list { columns: 2 10rem; column-gap: 1.65rem; padding: .2rem 1.15rem .4rem 2.4rem; font-size: .89rem; line-height: 1.5; }
+.committee-name-list li { break-inside: avoid; margin-bottom: .3rem; }
+.esd-partner-card { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1.25rem; align-items: start; padding: clamp(1rem, 3vw, 1.7rem); margin-block: 1rem 2rem; background: #f3f7f4; border: 1px solid #dbe6df; border-left: 4px solid #709981; }
+.esd-partner-card h3 { margin: 0 0 .55rem; color: var(--brand-blue); font-size: 1.25rem; line-height: 1.28; }
+.esd-partner-mark { display: block; background: white; border-radius: .2rem; padding: .55rem; }
+.esd-partner-mark img { display: block; width: 69px; height: auto; }
+@media (max-width: 760px) {
+  .conference-hero { grid-template-columns: minmax(0, 1fr); }
+  .conference-image { max-width: 540px; }
+  .conference-layout { grid-template-columns: minmax(0, 1fr); }
+  .conference-sidebar { display: grid; grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 440px) {
+  .conference-themes, .esd-partner-card { grid-template-columns: minmax(0, 1fr); }
+  .esd-partner-mark { justify-self: start; }
+}
+
+.announcement-list > ul > li:has(.conference-announcement-link) { position: relative; }
+.conference-announcement-link { font-weight: 700; }
+.conference-announcement-link::after { content: ""; position: absolute; inset: 0; }
+.conference-source-link { position: relative; z-index: 1; }
+.announcement-list a.conference-announcement-link:hover,
+.announcement-list a.conference-source-link:hover { text-decoration: underline; }

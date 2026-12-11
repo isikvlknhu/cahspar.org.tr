@@ -1,4 +1,8 @@
 ::: {.announcement-list}
+- [New]{.new-badge} 11 December 2026<br>
+  **Ankara 2027: First Call for Papers.** ÇAHSPAR is partnering with ESD Conference for an international conference on sustainable societies and social policy in Ankara on 29–30 May 2027.<br>
+  [Read the full announcement →](international-conferences.qmd){.conference-announcement-link} · [Official ESD call ↗](https://www.esd-conference.com/conference/151){.conference-source-link}
+
 - [New]{.new-badge} 6 December 2026  
   [**ÇAHSPAR Global Monthly: December 2026 is out**](global-monthly.qmd#december-2026). The inaugural issue examines job quality, labour rights and social protection around the world.
 
@@ -12,7 +16,7 @@
   [ÇAHSPAR First General Assembly Meeting — to be held on Saturday, 14 November 2026 at 14:00 in the Meeting Room of the Association Headquarters. Address: [Kızılırmak Mahallesi 1450. Sokak Hayat Plaza No:16/22 Çankaya/Ankara]{lang=tr}, Türkiye.](cahspar-ilk-genel-kurul-toplantisi.qmd)
 
 - [New]{.new-badge} 18 October 2026  
-  Preparations have begun for the international conference “Sustainable Societies and Social Policy: Pathways for Just and Inclusive Futures”, to be held in Ankara on 29–30 May 2027 as part of the ESD Conference (International Scientific Conference Economic and Social Development) series and the association’s international partnerships. Web of Science indexing for the Ankara proceedings has not been confirmed. Further details will be shared shortly.
+  Preparations have begun for the international conference “Sustainable Societies and Social Policy: Pathways for Just and Inclusive Futures”, to be held in Ankara on 29–30 May 2027 as part of the ESD Conference (International Scientific Conference Economic and Social Development) series and the association’s international partnerships. Web of Science indexing for the Ankara proceedings has not been confirmed. [See the published call](international-conferences.qmd).
 
 - [New]{.new-badge} 16 October 2026  
   [Board members Professor Dr Volkan Işık and Professor Dr Mustafa Çağlar Özdemir receive the Best Article Award and Professor Dr Mustafa Çağlar Özdemir receive the Best TextBook Award at the 2026 Social Policy Awards!](sosyal-politika-odulleri-2026.qmd)
