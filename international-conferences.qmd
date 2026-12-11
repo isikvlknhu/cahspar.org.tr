@@ -1,6 +1,6 @@
 ---
 title: ""
-pagetitle: "Ankara 2027 | International Conferences | ÇAHSPAR"
+pagetitle: "Sustainable Societies and Social Policy: Pathways for Just and Inclusive Futures | ÇAHSPAR"
 title-block: false
 page-layout: full
 body-classes: conferences-page
@@ -17,8 +17,7 @@ description: "First call for the Ankara 2027 ESD Conference on sustainable socie
     <div class="event-heading">
       <div class="event-heading-main">
         <p class="event-kicker"><span class="event-kind">Conference</span><span>Series: ESD Conference</span></p>
-        <h1 id="ankara-2027">Sustainable Societies and Social Policy</h1>
-        <p class="event-subtitle">Pathways for Just and Inclusive Futures</p>
+        <h1 id="ankara-2027">Sustainable Societies and Social Policy: <span class="event-subtitle">Pathways for Just and Inclusive Futures</span></h1>
         <p class="event-call">Ankara 2027 <span aria-hidden="true">·</span> First Call for Papers</p>
       </div>
       <dl class="event-facts" aria-label="Event at a glance">
@@ -30,7 +29,7 @@ description: "First call for the Ankara 2027 ESD Conference on sustainable socie
   </header>
   <nav class="conference-jumps" aria-label="On this conference page">
     <a href="#conference-overview">Description</a>
-    <a href="#conference-themes">Themes</a>
+    <a href="#conference-themes">Conference Topics</a>
     <a href="#conference-dates">Key dates</a>
     <a href="#conference-venue">Venue</a>
     <a href="#conference-programme">Programme</a>
@@ -40,21 +39,10 @@ description: "First call for the Ankara 2027 ESD Conference on sustainable socie
   <div class="conference-layout">
     <div>
       <section class="conference-section" id="conference-overview">
+        <p class="conference-label">01 / Conference overview</p>
         <h2>Description</h2>
         <p>How can social policy improve people’s lives as labour markets, welfare systems and local economies change? The Ankara edition of the International Scientific Conference on Economic and Social Development invites research on the institutions, policies and community initiatives that make these transitions fairer.</p>
         <p>ÇAHSPAR is a collaborating partner for the Ankara edition. Professor Dr Volkan Işık (Hacettepe University) chairs the Scientific Committee.</p>
-      </section>
-      <section class="conference-section" id="conference-themes">
-        <h2>Research themes</h2>
-        <div class="conference-themes">
-          <div><h3>Work and skills</h3><p>Job quality, workplace safety, school-to-work transitions and the changing organisation of work.</p></div>
-          <div><h3>Welfare and inclusion</h3><p>Social protection, inequality, care, gender equality, disability and migration.</p></div>
-          <div><h3>Social economy and place</h3><p>Cooperatives, social enterprise, civic participation, housing and local development.</p></div>
-          <div><h3>Green and digital transitions</h3><p>Climate policy, artificial intelligence, algorithmic management and sustainable governance.</p></div>
-          <div><h3>Global and regional development</h3><p>Globalisation, regional economies, education and knowledge, and sustainable tourism.</p></div>
-          <div><h3>Enterprise and entrepreneurship</h3><p>Organisational resilience, governance, small enterprises, innovation and value chains.</p></div>
-        </div>
-        <p><a href="https://www.esd-conference.com/conference/151#topics">See the full list of topics on ESD Conference</a>.</p>
       </section>
       <section class="conference-section event-programme" id="conference-programme">
         <h2>Programme</h2>
@@ -88,6 +76,74 @@ description: "First call for the Ankara 2027 ESD Conference on sustainable socie
       </section>
     </div>
   </div>
+  <section class="conference-section event-topics" id="conference-themes">
+    <p class="conference-label">02 / Call for papers</p>
+    <h2>Conference Topics</h2>
+    <section class="event-topic-track event-topic-track-featured" aria-labelledby="event-track-1">
+      <h3 id="event-track-1">Sustainable Societies and Social Policy: Pathways for Just and Inclusive Futures</h3>
+      <ul class="event-topic-list">
+        <li>Social Policy, Welfare States, Social Security and Social Protection</li>
+        <li>Poverty, Inequality and Social Exclusion</li>
+        <li>Labour Markets, Employment and the Future of Work</li>
+        <li>Decent Work, Quality of Working Life and Occupational Health and Safety</li>
+        <li>Family, Children and Care Policies</li>
+        <li>Gender Equality, Diversity and Inclusive Societies</li>
+        <li>Ageing, Disability and Disadvantaged Groups</li>
+        <li>Migration, Integration and Demographic Change</li>
+        <li>Health, Well-being, Social Care and Social Services</li>
+        <li>Education, Skills, Youth and School-to-Work Transitions</li>
+        <li>Housing, Urban Policy and Sustainable Communities</li>
+        <li>Crime, Social Justice, Rehabilitation and Social Reintegration</li>
+        <li>Civil Society, Civic Participation and Social Cohesion</li>
+        <li>Social Economy, Social Entrepreneurship and Cooperatives</li>
+        <li>Sustainable Development, Climate Change, Green Transition and Just Transition</li>
+        <li>Digital Transformation, Artificial Intelligence, Digital Labour and Algorithmic Management</li>
+        <li>Corporate Social Responsibility, ESG and Sustainable Governance</li>
+        <li>Law, Institutions and Public Governance</li>
+        <li>Local and Regional Development and Community Resilience</li>
+        <li>Sustainable Tourism and Destination Development</li>
+        <li>Innovation and Inclusive Economic and Social Development</li>
+      </ul>
+    </section>
+    <section class="event-topic-track" aria-labelledby="event-track-2">
+      <h3 id="event-track-2">Globalization and Challenges of the Modern World</h3>
+      <ul class="event-topic-list">
+        <li>Contemporary Economy and Globalization</li>
+        <li>The Economic Impact on Social Development and Democracy</li>
+        <li>Regional Development</li>
+        <li>National Economies Between Liberalization and Intervention</li>
+        <li>International and Local Capital Markets</li>
+        <li>Education and Knowledge Management</li>
+        <li>Towards Modern Welfare Economics</li>
+        <li>Modern Tendencies in Economy and Management of Tourism</li>
+      </ul>
+    </section>
+    <section class="event-topic-track" aria-labelledby="event-track-3">
+      <h3 id="event-track-3">Enterprise in Turbulent Environment</h3>
+      <ul class="event-topic-list">
+        <li>Building a Resilient Organization</li>
+        <li>The Economics of Modern Enterprise</li>
+        <li>Planning or Predicting: Concepts and Models</li>
+        <li>Corporate Governance</li>
+        <li>Manufacturing: Strategy, Technology, and Organization</li>
+        <li>Human Capital Management</li>
+        <li>Marketing Perspective</li>
+        <li>The Legal Environment of Business</li>
+        <li>Business Continuity</li>
+        <li>ICT Support to Business Activities</li>
+        <li>Corporate Finance</li>
+        <li>Accounting and Auditing</li>
+      </ul>
+    </section>
+    <section class="event-topic-track" aria-labelledby="event-track-4">
+      <h3 id="event-track-4">Entrepreneurship Caught Between Creativity and Bureaucracy</h3>
+      <ul class="event-topic-list">
+        <li>The Role of SMEs in National Economies</li>
+        <li>SMEs in Global Value Chains</li>
+        <li>Education for Creativity</li>
+      </ul>
+    </section>
+  </section>
     <section class="conference-section" id="conference-committees">
       <h2>Conference committees</h2>
       <section class="conference-committee">
