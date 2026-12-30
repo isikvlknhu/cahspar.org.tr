@@ -122,7 +122,7 @@ format:
     theme: cosmo
     css:
       - styles-editorial-mobile-masthead.css
-      - footer-partners.css
+      - footer-partners-balanced.css
     include-after-body: language-switcher.html
     lang: en-GB
     toc: false

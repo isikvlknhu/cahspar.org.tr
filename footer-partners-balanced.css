@@ -1,0 +1,14 @@
+/* Equal, compact logo tiles with original artwork proportions preserved. */
+.nav-footer-center .footer-partner-logos .footer-partner-logo {
+  width: 104px; min-width: 104px; height: 54px;
+  flex: 0 0 104px; box-sizing: border-box;
+  padding: 5px; align-items: center; justify-content: center;
+}
+.nav-footer-center .footer-partner-esd img {
+  height: 44px; width: auto; max-height: 44px; max-width: 44px;
+  flex-shrink: 0;
+}
+.nav-footer-center .footer-partner-pact img {
+  width: 92px; height: 38.333px; min-width: 92px;
+  max-width: 92px; max-height: 38.333px; flex-shrink: 0;
+}
