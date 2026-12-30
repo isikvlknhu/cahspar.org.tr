@@ -34,3 +34,17 @@ References to international organisations describe our research interests and so
   </div>
 </article>
 ```
+
+```{=html}
+<article class="esd-partner-card pact-partner-card" id="pact-for-skills" aria-labelledby="pact-partner-title">
+  <a class="esd-partner-mark pact-partner-mark" href="https://pact-for-skills.ec.europa.eu/index_en" aria-label="Pact for Skills official website">
+    <img src="assets/pact-for-skills-leader.svg" width="1080" height="450" alt="Pact for Skills Leader — an initiative of the European Commission">
+  </a>
+  <div>
+    <p class="conference-label">02 / European network membership</p>
+    <h3 id="pact-partner-title">Pact for Skills – European Commission</h3>
+    <p>ÇAHSPAR’s membership of the Pact for Skills was confirmed by the European Commission on 30 December 2026. The initiative supports lifelong learning, upskilling and reskilling through collaboration, knowledge exchange and skills partnerships. ÇAHSPAR aims to contribute its expertise in working life, social policy, vocational education and inclusive labour markets.</p>
+    <p class="esd-partner-links"><a href="https://pact-for-skills.ec.europa.eu/index_en">Official website ↗</a><a href="https://pact-for-skills.ec.europa.eu/about/pact-skills-members_en">Pact for Skills members ↗</a><a href="https://ec.europa.eu/eusurvey/publication/Pact_for_Skills_FORM">Partner search database ↗</a><a href="pact-for-skills.html">Membership announcement →</a></p>
+  </div>
+</article>
+```

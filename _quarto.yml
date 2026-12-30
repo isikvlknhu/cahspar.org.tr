@@ -105,7 +105,12 @@ website:
         href: "https://translate.google.com/translate?sl=en&tl=es&u=https://cahspar.org.tr/"
   page-footer:
     left: "Working Life and Social Policy Research Association"
-    center: "© 2026 ÇAHSPAR"
+    center: |
+      <span class="footer-partner-logos" role="group" aria-label="International partners and networks">
+      <a class="footer-partner-logo footer-partner-esd" href="/uluslararasi-isbirlikleri.html#esd-partner-title" aria-label="ESD Conference partnership"><img src="/assets/esd-conference-logo.jpg" alt="ESD Conference" width="69" height="82" loading="lazy"></a>
+      <a class="footer-partner-logo footer-partner-pact" href="/uluslararasi-isbirlikleri.html#pact-for-skills" aria-label="Pact for Skills membership"><img src="/assets/pact-for-skills-leader.svg" alt="Pact for Skills Leader" width="1080" height="450" loading="lazy"></a>
+      </span>
+      <span class="footer-copyright">© 2026 ÇAHSPAR</span>
     right:
       - text: "Contact"
         href: iletisim.qmd

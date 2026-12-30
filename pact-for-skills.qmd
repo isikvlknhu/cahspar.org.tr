@@ -1,0 +1,28 @@
+---
+title: "ÇAHSPAR joins the Pact for Skills"
+description: "ÇAHSPAR becomes a member of the European Commission’s Pact for Skills initiative, supporting lifelong learning and inclusive skills development."
+---
+
+[30 December 2026 · International engagement]{.conference-label}
+
+::: {.pact-news-layout}
+::: {.pact-news-copy}
+
+The Working Life and Social Policy Research Association (ÇAHSPAR) is pleased to announce that its application to join the European Commission’s **Pact for Skills** has been accepted.
+
+The Pact for Skills brings together organisations across Europe to develop workforce skills, promote lifelong learning and respond to emerging labour market needs.
+
+Through this membership, ÇAHSPAR aims to strengthen international cooperation in vocational education, upskilling and reskilling; develop new research and project partnerships; and contribute to equal opportunities and a more inclusive world of work. Members also benefit from access to networking, knowledge exchange and guidance on relevant funding opportunities.
+
+Membership reflects our commitment to the Pact for Skills Charter and its principles. It does not constitute an award of EU funding.
+
+[Explore Pact for Skills ↗](https://pact-for-skills.ec.europa.eu/index_en){.button-primary} [View the members directory ↗](https://pact-for-skills.ec.europa.eu/about/pact-skills-members_en){.button-secondary}
+
+[Our international partnerships →](uluslararasi-isbirlikleri.qmd)
+
+:::
+
+::: {.pact-news-badge}
+![Pact for Skills Leader — an initiative of the European Commission](assets/pact-for-skills-leader.svg){width="100%"}
+:::
+:::

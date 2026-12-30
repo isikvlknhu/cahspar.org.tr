@@ -632,3 +632,32 @@ body.conferences-page #quarto-content > main.content { padding-top: clamp(1.5rem
 .event-topic-list { columns: 3 14rem; column-gap: 2rem; margin: 0; padding-inline-start: 1.1rem; font-size: .875rem; line-height: 1.55; }
 .ankara-conference .event-topic-list li { break-inside: avoid; margin: 0 0 .28rem; }
 @media (max-width: 520px) { .event-topic-list { columns: 1; } }
+
+
+/* International affiliation logos: small, accessible, shared site-wide. */
+.nav-footer-center .footer-partner-logos {
+  display: flex; justify-content: center; align-items: center; flex-wrap: wrap;
+  gap: .65rem; margin: 0 0 .65rem;
+}
+.nav-footer-center .footer-partner-logo {
+  display: inline-flex; justify-content: center; align-items: center;
+  height: 50px; padding: .25rem .5rem; background: #fff;
+  border-radius: .2rem; text-decoration: none;
+}
+.nav-footer-center .footer-partner-logo img { display: block; width: auto; height: auto; object-fit: contain; }
+.nav-footer-center .footer-partner-esd img { max-height: 40px; max-width: 40px; }
+.nav-footer-center .footer-partner-pact img { max-height: 40px; max-width: 110px; }
+.nav-footer-center .footer-partner-logo:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.nav-footer-center .footer-copyright { display: block; }
+.pact-partner-mark { align-self: start; }
+.pact-partner-mark img { width: 156px; max-width: 100%; height: auto; }
+.pact-news-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(210px, 31%); align-items: start; gap: clamp(1.2rem, 4vw, 3rem); margin-block: 1.3rem 2rem; }
+.pact-news-badge { background: #fff; border: 1px solid #dbe6df; padding: clamp(.9rem, 2vw, 1.7rem); border-radius: .2rem; }
+.pact-news-badge img { display: block; width: 100%; height: auto; }
+.pact-news-badge .quarto-figure { margin: 0; }
+.pact-news-badge figcaption { display: none; }
+@media (max-width: 767px) {
+  .nav-footer-center .footer-partner-logos { justify-content: flex-start; }
+  .pact-news-layout { grid-template-columns: 1fr; }
+  .pact-news-badge { max-width: 310px; }
+}

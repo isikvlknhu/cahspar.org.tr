@@ -1,4 +1,8 @@
 ::: {.announcement-list}
+- [New]{.new-badge} 30 December 2026<br>
+  **[ÇAHSPAR joins the European Commission’s Pact for Skills](pact-for-skills.qmd).** Our membership opens new opportunities for international cooperation in lifelong learning, vocational education and skills development.<br>
+  [Read the full announcement →](pact-for-skills.qmd) · [Pact for Skills members ↗](https://pact-for-skills.ec.europa.eu/about/pact-skills-members_en)
+
 - [New]{.new-badge} 11 December 2026<br>
   **Ankara 2027: First Call for Papers.** ÇAHSPAR is partnering with ESD Conference for an international conference on sustainable societies and social policy in Ankara on 29–30 May 2027.<br>
   [Read the full announcement →](international-conferences.qmd){.conference-announcement-link} · [Official ESD call ↗](https://www.esd-conference.com/conference/151){.conference-source-link}
