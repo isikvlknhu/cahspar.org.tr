@@ -1,0 +1,3 @@
+/* Explicit intrinsic dimensions preserve the official SVG in the shared footer. */
+.nav-footer-center .footer-partner-pact { min-width: 112px; flex-shrink: 0; }
+.nav-footer-center .footer-partner-pact img { width: 96px; height: 40px; min-width: 96px; flex-shrink: 0; }
